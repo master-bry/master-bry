@@ -39,18 +39,18 @@
 <h2 align="center">Project Highlights</h2>
 
 <p align="center">
-  <a href="https://github.com/master-bry/ems-frontend"><img src="../assets/svg/projects/ems_frontend.svg" width="45%" alt="ems-frontend project card" /></a>
-  <a href="https://github.com/master-bry/finance"><img src="../assets/svg/projects/finance_api.svg" width="45%" alt="finance API project card" /></a>
+  <a href="https://github.com/master-bry/ems-frontend"><img src="../assets/svg/projects/ems_frontend.svg" width="47%" alt="ems-frontend project card" /></a>
+  <a href="https://github.com/master-bry/finance"><img src="../assets/svg/projects/finance_api.svg" width="47%" alt="finance API project card" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/master-bry/Nihudumie_App"><img src="../assets/svg/projects/nihudumie_app.svg" width="45%" alt="Nihudumie_App project card" /></a>
-  <a href="https://github.com/master-bry/FloodAlertApp"><img src="../assets/svg/projects/flood_alert_app.svg" width="45%" alt="FloodAlertApp project card" /></a>
+  <a href="https://github.com/master-bry/Nihudumie_App"><img src="../assets/svg/projects/nihudumie_app.svg" width="47%" alt="Nihudumie_App project card" /></a>
+  <a href="https://github.com/master-bry/FloodAlertApp"><img src="../assets/svg/projects/flood_alert_app.svg" width="47%" alt="FloodAlertApp project card" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/master-bry/nyc-taxi-pipeline"><img src="../assets/svg/projects/nyc_taxi_pipeline.svg" width="45%" alt="nyc-taxi-pipeline project card" /></a>
-  <a href="https://github.com/master-bry/spark-project"><img src="../assets/svg/projects/spark_project.svg" width="45%" alt="spark-project project card" /></a>
+  <a href="https://github.com/master-bry/nyc-taxi-pipeline"><img src="../assets/svg/projects/nyc_taxi_pipeline.svg" width="47%" alt="nyc-taxi-pipeline project card" /></a>
+  <a href="https://github.com/master-bry/spark-project"><img src="../assets/svg/projects/spark_project.svg" width="47%" alt="spark-project project card" /></a>
 </p>
 
 ## Project Index
