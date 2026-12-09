@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img"><title>master-bry portal</title><rect x="1" y="1" width="898" height="218" rx="12" fill="#111c33" stroke="#0ea5e9" stroke-opacity="0.5"/><text x="32" y="50" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#94a3b8">PORTAL / master-bry</text>
+<text x="32" y="100" font-family="JetBrains Mono, Consolas, monospace" font-size="34" font-weight="700" fill="#e2e8f0">Brayan Ngowi</text>
+<text x="32" y="134" font-family="JetBrains Mono, Consolas, monospace" font-size="16" fill="#0ea5e9">Software Engineer - React, Laravel, Spring Boot, Flutter</text>
+<text x="32" y="168" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#94a3b8">BSc. Software Engineering, UDOM | Dodoma, Tanzania</text>
+<circle cx="40" cy="195" r="5" fill="#22c55e"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="56" y="200" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#22c55e">open to new opportunities</text>
+<g stroke="#1e293b"><rect x="640" y="60" width="220" height="110" rx="8" fill="#0f172a"/></g>
+<text x="660" y="90" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#94a3b8">focus</text><text x="660" y="112" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#e2e8f0">web apps, APIs</text>
+<text x="660" y="140" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#94a3b8">secondary</text><text x="660" y="160" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#e2e8f0">data engineering</text></svg>
