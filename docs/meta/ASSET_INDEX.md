@@ -61,6 +61,15 @@ This index tracks the SVG assets used by the profile system and what each one do
 | `docs/assets/svg/projects/nyc_taxi_pipeline.svg` | nyc-taxi-pipeline card. |
 | `docs/assets/svg/projects/spark_project.svg` | spark-project card. |
 
+## Generated Assets
+
+These two files are rebuilt daily by `.github/workflows/profile-stats.yml` using `scripts/generate-stats.mjs`. Do not edit them by hand.
+
+| Asset | Used for |
+| --- | --- |
+| `assets/stats.svg` | README and Projects page stats card. |
+| `assets/trophies.svg` | README trophies row. |
+
 ## Other
 
 | Asset | Used for |

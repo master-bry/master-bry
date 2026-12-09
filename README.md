@@ -178,7 +178,13 @@ I am a software engineer whose main craft is building **web and mobile applicati
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=master-bry&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img src="./assets/stats.svg" width="92%" alt="GitHub stats: stars, commits, pull requests, issues, repositories, followers and top languages" />
+</p>
+
+### Trophies
+
+<p align="center">
+  <img src="./assets/trophies.svg" width="92%" alt="GitHub trophies for stars, commits, followers, repositories, pull requests, issues, languages and experience" />
 </p>
 
 <p align="center">
