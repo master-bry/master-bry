@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">
-  <samp>&gt; Hey there, I am <b><a target="_blank" href="https://github.com/master-bry">master-bry</a></b></samp>
+  <samp>&gt; Hey there, I am <b><a target="_blank" href="https://github.com/master-bry">Brayan Ngowi</a></b></samp>
 </h3>
 
 <p align="center">
