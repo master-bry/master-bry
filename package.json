@@ -1,0 +1,9 @@
+{
+  "name": "master-bry-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-local-links.mjs && node scripts/check-image-alt-text.mjs && node scripts/check-svg-assets.mjs"
+  }
+}

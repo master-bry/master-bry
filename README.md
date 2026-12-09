@@ -27,7 +27,7 @@
   <a href="./docs/pages/COLLAB.md"><b>Collaboration</b></a>
 </p>
 
-<p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="Section divider" /></p>
 
 <p align="center">
   <img src="./docs/assets/svg/pages/system_access_title.svg" width="100%" alt="System access section title" />
@@ -47,10 +47,14 @@
   <a href="./docs/pages/LABS.md"><img width="34%" src="./docs/assets/svg/system/explore_labs_button.svg" alt="Explore Labs" /></a>
 </p>
 
-<p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="Section divider" /></p>
 
 <p align="center">
   <img src="./docs/assets/svg/pages/core_panel.svg" width="100%" alt="Core profile panel" />
+</p>
+
+<p align="center">
+  <img src="./docs/assets/svg/system/profile_architecture.svg" width="100%" alt="Profile architecture from README to website, projects, labs, domains and collaboration" />
 </p>
 
 I am a software engineer whose main craft is building **web and mobile applications**: responsive React interfaces, Laravel and Spring Boot APIs, and polished Flutter and Kotlin apps. I care about clean architecture, intuitive UX and maintainable code. Data engineering is part of my toolkit, used to feed applications with reliable data.
@@ -62,7 +66,7 @@ I am a software engineer whose main craft is building **web and mobile applicati
 - Guiding principle: *clean interfaces, honest metrics, durable systems*
 - Fun fact: *"Hope keeps us alive, but don't forget to live!"*
 
-<p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="Section divider" /></p>
 
 ## Technologies, Projects and Domains
 
@@ -128,7 +132,7 @@ I am a software engineer whose main craft is building **web and mobile applicati
 <h3>Focus Domains</h3>
 
 <a href="./docs/pages/DOMAINS.md">
-  <img src="./docs/assets/svg/pages/focus_domains.svg" width="220" alt="Focus domains navigation panel">
+  <img src="./docs/assets/svg/pages/domains_panel.svg" width="220" alt="Focus domains navigation panel">
 </a>
 
 </td>
@@ -136,7 +140,7 @@ I am a software engineer whose main craft is building **web and mobile applicati
 </tr>
 </table>
 
-<p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="Section divider" /></p>
 
 ### Featured Projects
 
@@ -165,7 +169,7 @@ I am a software engineer whose main craft is building **web and mobile applicati
 </tr>
 </table>
 
-<p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="Section divider" /></p>
 
 ### Vital Statistics
 
@@ -181,7 +185,7 @@ I am a software engineer whose main craft is building **web and mobile applicati
   <img src="https://komarev.com/ghpvc/?username=master-bry&label=PROFILE%20VIEWS&color=0ea5e9&style=flat-square" alt="Profile views" />
 </p>
 
-<p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="Section divider" /></p>
 
 ### Currently Leveling Up
 
@@ -208,7 +212,7 @@ I am a software engineer whose main craft is building **web and mobile applicati
 </tr>
 </table>
 
-<p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="Section divider" /></p>
 
 <table width="100%" border="0" cellspacing="10" cellpadding="0">
 <tr>
@@ -258,7 +262,7 @@ I am open to collaborating on:
   <a href="https://stackoverflow.com/users/25196009/brythemaster"><img src="https://img.shields.io/badge/Stack%20Overflow-brythemaster-F48024?style=flat-square&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
 </p>
 
-<p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="Section divider" /></p>
 
 <p align="center"><i>Clean interfaces, honest metrics, durable systems.</i></p>
 <p align="center">Star the repos if they helped you.</p>
@@ -271,9 +275,12 @@ I am open to collaborating on:
   <a href="./docs/pages/COLLAB.md">Collaboration</a> |
   <a href="./docs/meta/ROADMAP.md">Roadmap</a> |
   <a href="./docs/meta/STYLE_GUIDE.md">Style Guide</a> |
+  <a href="./docs/meta/MOTION_SYSTEM.md">Motion System</a> |
+  <a href="./docs/meta/VISUAL_AUDIT.md">Visual Audit</a> |
+  <a href="./docs/meta/SHOWCASE_STRATEGY.md">Showcase Strategy</a> |
   <a href="./docs/meta/ASSET_INDEX.md">Asset Index</a>
 </p>
 
 <p align="center">
-  <a href="./docs/easter-eggs/easter_egg.md"><img src="./docs/assets/svg/system/divider.svg" width="20px" height="6px" alt="Hidden link" /></a>
+  <a href="./docs/easter-eggs/easter_egg.md"><img src="./docs/assets/svg/system/divider.svg" width="20px" height="6px" alt="Hidden easter egg link" /></a>
 </p>

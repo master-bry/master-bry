@@ -1,7 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img"><title>master-bry header</title>
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#0b2540"/></linearGradient>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img"><title>master-bry header</title><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#0b2540"/></linearGradient>
 <linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#22c55e"/></linearGradient></defs>
-<rect width="1200" height="240" fill="url(#g)"/>
-<rect x="0" y="236" width="1200" height="4" fill="url(#a)"><animate attributeName="opacity" values="0.4;1;0.4" dur="4s" repeatCount="indefinite"/></rect>
-<text x="600" y="115" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="64" font-weight="700" fill="#e2e8f0">master-bry</text>
-<text x="600" y="165" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="20" fill="#0ea5e9">Software Engineer | Web &amp; Mobile | Dodoma, Tanzania</text></svg>
+<rect width="1200" height="240" fill="url(#g)"/><rect y="236" width="1200" height="4" fill="url(#a)"><animate attributeName="opacity" values="0.5;1;0.5" dur="12s" repeatCount="indefinite"/></rect>
+<text x="600" y="115" font-family="JetBrains Mono, Consolas, monospace" font-size="64" fill="#e2e8f0" text-anchor="middle" font-weight="700">master-bry</text><text x="600" y="165" font-family="JetBrains Mono, Consolas, monospace" font-size="20" fill="#0ea5e9" text-anchor="middle">Software Engineer | Web &amp; Mobile | Dodoma, Tanzania</text></svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img"><title>Easter egg</title>
+<rect width="900" height="260" rx="14" fill="#0f172a"/><rect x="1" y="1" width="898" height="258" rx="14" fill="none" stroke="#0ea5e9" stroke-opacity="0.55"/>
+<circle cx="32" cy="30" r="6" fill="#f59e0b"/><circle cx="54" cy="30" r="6" fill="#22c55e"/><circle cx="76" cy="30" r="6" fill="#0ea5e9"/>
+<text x="40" y="100" font-family="JetBrains Mono, Consolas, monospace" font-size="18" fill="#94a3b8">$ cat secret.txt</text>
+<text x="40" y="150" font-family="JetBrains Mono, Consolas, monospace" font-size="26" font-weight="700" fill="#e2e8f0">Hope keeps us alive,</text>
+<text x="40" y="190" font-family="JetBrains Mono, Consolas, monospace" font-size="26" font-weight="700" fill="#e2e8f0">but don't forget to live!</text>
+<rect x="40" y="208" width="14" height="26" fill="#22c55e"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/></rect></svg>
