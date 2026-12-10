@@ -33,9 +33,9 @@
 </defs>
 <rect x="0.75" y="0.75" width="278.5" height="138.5" rx="16" fill="url(#bgmobilelab)"/>
 <rect x="0.75" y="0.75" width="278.5" height="138.5" rx="16" fill="url(#gridmobilelab)"/>
-<ellipse cx="33.6" cy="11.200000000000001" rx="128.8" ry="105" fill="url(#gamobilelab)"/>
-<ellipse cx="257.6" cy="134.4" rx="117.6" ry="109.2" fill="url(#gbmobilelab)"/>
-<rect x="0.75" y="0.75" width="278.5" height="138.5" rx="16" fill="none" stroke="url(#rimmobilelab)" stroke-width="1.4" stroke-opacity="0.72"/>
+<ellipse cx="33.6" cy="11.200000000000001" rx="128.8" ry="105" fill="url(#gamobilelab)"><animate attributeName="opacity" values="0.62;1;0.62" dur="15s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="257.6" cy="134.4" rx="117.6" ry="109.2" fill="url(#gbmobilelab)"><animate attributeName="opacity" values="0.62;1;0.62" dur="15s" repeatCount="indefinite"/></ellipse>
+<rect x="0.75" y="0.75" width="278.5" height="138.5" rx="16" fill="none" stroke="url(#rimmobilelab)" stroke-width="1.4" stroke-opacity="0.72"/><rect x="0.75" y="0.75" width="278.5" height="138.5" rx="16" fill="none" stroke="url(#rimmobilelab)" stroke-width="1.2" stroke-opacity="0.55" stroke-dasharray="420 150" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-1140" dur="18s" repeatCount="indefinite"/></rect><rect x="17.46" y="1.35" width="245.07999999999998" height="1.4" rx="0.7" fill="url(#fademobilelab)" opacity="0.45"><animate attributeName="opacity" values="0.18;0.62;0.18" dur="11s" repeatCount="indefinite"/></rect><rect x="14.75" y="6.75" width="15" height="1.4" rx="0.7" fill="url(#fademobilelab)" opacity="0.7"><animate attributeName="x" values="14.75;241.25;14.75" dur="16.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.12;0.7;0.12" dur="16.5s" repeatCount="indefinite"/></rect>
 <text x="20" y="26" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#34d399" text-anchor="start" letter-spacing="2.2">LAB / 02</text>
 <text x="260" y="26" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="7.5" fill="#6e86a6" text-anchor="end" letter-spacing="1.4">MOBILE LAB</text>
 <g transform="translate(20 42)">

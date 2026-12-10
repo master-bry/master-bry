@@ -31,7 +31,7 @@
     <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
 </defs>
-<rect y="2.2" width="900" height="1.4" fill="url(#fadedivider)"/>
-<path d="M450 0.4 453 3l-3 2.6L447 3Z" fill="#22d3ee" opacity="0.9"/>
-<circle cx="424" cy="3" r="1" fill="#22d3ee" opacity="0.7"/>
-<circle cx="476" cy="3" r="1" fill="#8b5cf6" opacity="0.7"/></svg>
+<rect y="2.2" width="900" height="1.4" fill="url(#fadedivider)"/><rect x="-140" y="2.2" width="140" height="1.4" fill="url(#fadedivider)" opacity="0.95"><animate attributeName="x" values="-140;900" dur="19s" repeatCount="indefinite"/></rect>
+<path d="M450 0.4 453 3l-3 2.6L447 3Z" fill="#22d3ee" opacity="0.9"><animate attributeName="opacity" values="0.55;1;0.55" dur="9s" repeatCount="indefinite"/></path>
+<circle cx="424" cy="3" r="1" fill="#22d3ee" opacity="0.7"><animate attributeName="opacity" values="0.35;0.8;0.35" dur="11s" repeatCount="indefinite"/></circle>
+<circle cx="476" cy="3" r="1" fill="#8b5cf6" opacity="0.7"><animate attributeName="opacity" values="0.35;0.8;0.35" dur="13s" repeatCount="indefinite"/></circle></svg>

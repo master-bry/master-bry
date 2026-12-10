@@ -31,8 +31,8 @@
     <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
 </defs>
-<rect x="1" y="1" width="298" height="54" rx="27" fill="#0b1729" stroke="url(#rimexplore)" stroke-width="1.6"/>
-<rect x="18" y="1.5" width="264" height="1" fill="url(#fadeexplore)" opacity="0.7"/>
+<rect x="1" y="1" width="298" height="54" rx="27" fill="#0b1729" stroke="url(#rimexplore)" stroke-width="1.6"/><rect x="1" y="1" width="298" height="54" rx="27" fill="none" stroke="url(#rimexplore)" stroke-width="1.2" stroke-opacity="0.55" stroke-dasharray="420 150" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-1140" dur="24s" repeatCount="indefinite"/></rect><rect x="15" y="7" width="15" height="1.4" rx="0.7" fill="url(#fadeexplore)" opacity="0.7"><animate attributeName="x" values="15;261;15" dur="15s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.12;0.7;0.12" dur="15s" repeatCount="indefinite"/></rect>
+<rect x="18" y="1.5" width="264" height="1" fill="url(#fadeexplore)" opacity="0.7"><animate attributeName="opacity" values="0.28;0.72;0.28" dur="9.5s" repeatCount="indefinite"/></rect>
 <circle cx="36" cy="28" r="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity="0.35"/>
 <text x="36" y="32" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9" fill="#22d3ee" text-anchor="middle">01</text>
 <text x="60" y="33" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#eaf2ff" text-anchor="start" font-weight="700">Explore the Labs</text>

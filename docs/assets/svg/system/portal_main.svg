@@ -33,9 +33,9 @@
 </defs>
 <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="18" fill="url(#bgportal)"/>
 <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="18" fill="url(#gridportal)"/>
-<ellipse cx="108" cy="17.6" rx="414" ry="165" fill="url(#gaportal)"/>
-<ellipse cx="828" cy="211.2" rx="378" ry="171.6" fill="url(#gbportal)"/>
-<rect x="0.75" y="0.75" width="898.5" height="218.5" rx="18" fill="none" stroke="url(#rimportal)" stroke-width="1.4" stroke-opacity="0.72"/>
+<ellipse cx="108" cy="17.6" rx="414" ry="165" fill="url(#gaportal)"><animate attributeName="opacity" values="0.62;1;0.62" dur="17s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="828" cy="211.2" rx="378" ry="171.6" fill="url(#gbportal)"><animate attributeName="opacity" values="0.62;1;0.62" dur="17s" repeatCount="indefinite"/></ellipse>
+<rect x="0.75" y="0.75" width="898.5" height="218.5" rx="18" fill="none" stroke="url(#rimportal)" stroke-width="1.4" stroke-opacity="0.72"/><rect x="0.75" y="0.75" width="898.5" height="218.5" rx="18" fill="none" stroke="url(#rimportal)" stroke-width="1.2" stroke-opacity="0.55" stroke-dasharray="420 150" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-1140" dur="20s" repeatCount="indefinite"/></rect><rect x="18.75" y="1.35" width="862.5" height="1.4" rx="0.7" fill="url(#fadeportal)" opacity="0.45"><animate attributeName="opacity" values="0.18;0.62;0.18" dur="10.5s" repeatCount="indefinite"/></rect><rect x="14.75" y="6.75" width="15" height="1.4" rx="0.7" fill="url(#fadeportal)" opacity="0.7"><animate attributeName="x" values="14.75;861.25;14.75" dur="18s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.12;0.7;0.12" dur="18s" repeatCount="indefinite"/></rect>
 <path d="M18 32V18H32" fill="none" stroke="#22d3ee" stroke-opacity="0.34" stroke-width="1.4" stroke-linecap="round"/><path d="M868 18H882V32" fill="none" stroke="#22d3ee" stroke-opacity="0.34" stroke-width="1.4" stroke-linecap="round"/><path d="M882 188V202H868" fill="none" stroke="#22d3ee" stroke-opacity="0.34" stroke-width="1.4" stroke-linecap="round"/><path d="M32 202H18V188" fill="none" stroke="#22d3ee" stroke-opacity="0.34" stroke-width="1.4" stroke-linecap="round"/>
 <text x="36" y="40" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="10" fill="#22d3ee" text-anchor="start" letter-spacing="2.6">PORTAL / 01 — IDENTITY</text>
 <text x="36" y="96" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="36" fill="#eaf2ff" text-anchor="start" font-weight="700">Brayan Ngowi</text>

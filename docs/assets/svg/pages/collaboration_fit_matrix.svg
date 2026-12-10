@@ -33,9 +33,9 @@
 </defs>
 <rect x="0.75" y="0.75" width="898.5" height="268.5" rx="18" fill="url(#bgfit)"/>
 <rect x="0.75" y="0.75" width="898.5" height="268.5" rx="18" fill="url(#gridfit)"/>
-<ellipse cx="108" cy="21.6" rx="414" ry="202.5" fill="url(#gafit)"/>
-<ellipse cx="828" cy="259.2" rx="378" ry="210.6" fill="url(#gbfit)"/>
-<rect x="0.75" y="0.75" width="898.5" height="268.5" rx="18" fill="none" stroke="url(#rimfit)" stroke-width="1.4" stroke-opacity="0.72"/>
+<ellipse cx="108" cy="21.6" rx="414" ry="202.5" fill="url(#gafit)"><animate attributeName="opacity" values="0.62;1;0.62" dur="17s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="828" cy="259.2" rx="378" ry="210.6" fill="url(#gbfit)"><animate attributeName="opacity" values="0.62;1;0.62" dur="17s" repeatCount="indefinite"/></ellipse>
+<rect x="0.75" y="0.75" width="898.5" height="268.5" rx="18" fill="none" stroke="url(#rimfit)" stroke-width="1.4" stroke-opacity="0.72"/><rect x="0.75" y="0.75" width="898.5" height="268.5" rx="18" fill="none" stroke="url(#rimfit)" stroke-width="1.2" stroke-opacity="0.55" stroke-dasharray="420 150" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-1140" dur="18s" repeatCount="indefinite"/></rect><rect x="18.75" y="1.35" width="862.5" height="1.4" rx="0.7" fill="url(#fadefit)" opacity="0.45"><animate attributeName="opacity" values="0.18;0.62;0.18" dur="10.5s" repeatCount="indefinite"/></rect><rect x="14.75" y="6.75" width="15" height="1.4" rx="0.7" fill="url(#fadefit)" opacity="0.7"><animate attributeName="x" values="14.75;861.25;14.75" dur="18s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.12;0.7;0.12" dur="18s" repeatCount="indefinite"/></rect>
 <text x="30" y="34" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="10" fill="#22d3ee" text-anchor="start" letter-spacing="2.4">FIT MATRIX</text>
 <text x="870" y="34" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6e86a6" text-anchor="end" letter-spacing="1.4">GOOD SIGNAL / BAD SIGNAL</text>
 <rect x="30" y="54" width="400" height="194" rx="16" fill="#0b1729" stroke="#34d399" stroke-opacity="0.32"/>
