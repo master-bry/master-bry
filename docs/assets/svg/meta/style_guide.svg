@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="150" viewBox="0 0 280 150" role="img"><title>Style Guide</title><desc>Style Guide card — Aurora Signal palette, typography and layout rules</desc>
+<defs>
+  <linearGradient id="bgcstyle_guide" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050a16"/>
+    <stop offset="0.55" stop-color="#081426"/>
+    <stop offset="1" stop-color="#0a1b32"/>
+  </linearGradient>
+  <linearGradient id="rimcstyle_guide" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#22d3ee"/>
+    <stop offset="0.55" stop-color="#3b82f6"/>
+    <stop offset="1" stop-color="#8b5cf6"/>
+  </linearGradient>
+  <pattern id="gridcstyle_guide" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#22d3ee" stroke-opacity="0.045"/>
+  </pattern>
+  <radialGradient id="gacstyle_guide" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="gbcstyle_guide" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.13"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="scancstyle_guide" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.5"/>
+    <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="scanvcstyle_guide" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.45"/>
+    <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect x="0.75" y="0.75" width="278.5" height="148.5" rx="16" fill="url(#bgcstyle_guide)"/>
+<rect x="0.75" y="0.75" width="278.5" height="148.5" rx="16" fill="url(#gridcstyle_guide)"/>
+<ellipse cx="34" cy="12" rx="129" ry="108" fill="url(#gacstyle_guide)"/>
+<ellipse cx="258" cy="144" rx="118" ry="117" fill="url(#gbcstyle_guide)"/>
+<rect x="0.75" y="0.75" width="278.5" height="148.5" rx="16" fill="none" stroke="url(#rimcstyle_guide)" stroke-width="1.4" stroke-opacity="0.26"/>
+<rect x="0.75" y="0.75" width="278.5" height="148.5" rx="16" fill="none" stroke="url(#rimcstyle_guide)" stroke-width="1.4" stroke-dasharray="380 120" stroke-opacity="0.7" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-500" dur="20.5s" repeatCount="indefinite"/></rect>
+<rect x="1" y="1" width="278" height="1.6" rx="0.8" fill="url(#rimcstyle_guide)" opacity="0.5"><animate attributeName="opacity" values="0.22;0.68;0.22" dur="9.5s" repeatCount="indefinite"/></rect>
+<text x="20" y="23" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8" fill="#22d3ee" text-anchor="start" letter-spacing="2">DESIGN / 07</text>
+<text x="260" y="23" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="7.4" fill="#34d399" text-anchor="end" letter-spacing="1.6">LIVE</text>
+<circle cx="228" cy="20.5" r="2.3" fill="#34d399"><animate attributeName="opacity" values="1;0.2;1" dur="5.4s" repeatCount="indefinite"/></circle>
+<g transform="translate(20 33)">
+  <rect width="30" height="30" rx="9" fill="#22d3ee" fill-opacity="0.09" stroke="#22d3ee" stroke-opacity="0.32"/>
+  <g transform="translate(7 7)" color="#22d3ee" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6"/><circle cx="6" cy="6.1" r="0.9" fill="currentColor" stroke="none"/><circle cx="10" cy="6.1" r="0.9" fill="currentColor" stroke="none"/><circle cx="6.6" cy="10.1" r="0.9" fill="currentColor" stroke="none"/></g>
+</g>
+<text x="60" y="50" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="18" fill="#eaf2ff" text-anchor="start" font-weight="700">Style Guide</text>
+<text x="60" y="66" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.4" fill="#93a8c6" text-anchor="start">Palette · type · layout</text>
+
+<circle cx="250" cy="88" r="1" fill="#22d3ee" opacity="0.4"><animateTransform attributeName="transform" type="translate" values="0 0; -2 -3; 0 0" dur="16s" repeatCount="indefinite"/></circle>
+<g>
+<rect x="22" y="92" width="20" height="20" rx="6" fill="#22d3ee" fill-opacity="0.2" stroke="#22d3ee" stroke-opacity="0.45"><animate attributeName="fill-opacity" values="0.16;0.72;0.16" dur="12s" begin="0s" repeatCount="indefinite"/></rect>
+<rect x="52" y="92" width="20" height="20" rx="6" fill="#3b82f6" fill-opacity="0.2" stroke="#3b82f6" stroke-opacity="0.45"><animate attributeName="fill-opacity" values="0.16;0.72;0.16" dur="12s" begin="2.6s" repeatCount="indefinite"/></rect>
+<rect x="82" y="92" width="20" height="20" rx="6" fill="#8b5cf6" fill-opacity="0.2" stroke="#8b5cf6" stroke-opacity="0.45"><animate attributeName="fill-opacity" values="0.16;0.72;0.16" dur="12s" begin="5.2s" repeatCount="indefinite"/></rect>
+<rect x="112" y="92" width="20" height="20" rx="6" fill="#34d399" fill-opacity="0.2" stroke="#34d399" stroke-opacity="0.45"><animate attributeName="fill-opacity" values="0.16;0.72;0.16" dur="12s" begin="7.8s" repeatCount="indefinite"/></rect>
+</g>
+<path d="M152 86v32" stroke="#1b304c" stroke-width="1"/>
+<rect x="168" y="92" width="64" height="4" rx="2" fill="#eaf2ff" opacity="0.7"/>
+<rect x="168" y="101" width="46" height="3" rx="1.5" fill="#eaf2ff" opacity="0.4"/>
+<rect x="168" y="109" width="58" height="2" rx="1" fill="#eaf2ff" opacity="0.26"/>
+<path d="M168 118h64" stroke="#22d3ee" stroke-width="1.2" stroke-dasharray="2 8" stroke-opacity="0.6"><animate attributeName="stroke-dashoffset" from="0" to="-20" dur="6s" repeatCount="indefinite"/></path>
+<path d="M20 128h240" stroke="#1b304c" stroke-width="1"/>
+<text x="20" y="142" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.2" fill="#22d3ee" text-anchor="start" letter-spacing="1.3">OPEN PAGE</text>
+<path d="M250 138h9m-4-4 4 4-4 4" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

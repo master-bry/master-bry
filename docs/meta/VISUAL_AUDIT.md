@@ -32,6 +32,7 @@ Major visuals: SVGs used as navigation, headers, lab cards, project cards, profi
 | `docs/assets/svg/pages/tech_projects_panel.svg` | Projects route | Keep as navigation, not a hero. |
 | `docs/assets/svg/pages/domains_panel.svg` | Domains route | Keep as navigation, not a hero. |
 | `docs/assets/svg/pages/collaboration_panel.svg` | Collaboration route | Keep near the contact section. |
+| `docs/assets/svg/meta/*.svg` | Profile system footer cards | Keep as a matched 11-card live set: 9 standard cards plus 2 wide cards, slow border flow and one pulsing node each. |
 | `assets/stats.svg`, `assets/trophies.svg` | Telemetry | Generated; never hand-edit. |
 
 ## Docs-Level Visuals
@@ -39,6 +40,7 @@ Major visuals: SVGs used as navigation, headers, lab cards, project cards, profi
 | Asset group | Standard |
 | --- | --- |
 | Navigation SVGs | Consistent 300×100 frame and simple labels. |
+| Profile system cards | Matched 280×150 set (420×150 for two wide cards); slow signal routes and staggered border motion. |
 | Project cards | Slow border animation, no competing motion across all cards. |
 | Collaboration diagrams | More structured than project cards; signal color per track. |
 | Domain diagrams | Unique compositions for the domain radar and principles. |

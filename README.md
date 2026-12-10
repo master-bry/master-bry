@@ -253,22 +253,61 @@ The best first message has a concrete problem, a defined scope and a first miles
 
 <p align="center"><img src="./docs/assets/svg/system/divider.svg" width="100%" alt="Section divider" /></p>
 
-<p align="center"><i>Clean interfaces, honest metrics, durable systems.</i></p>
-<p align="center">Star the repos if they helped you.</p>
+## Profile system
 
 <p align="center">
-  <a href="./.github/CODE_OF_CONDUCT.md">Code of Conduct</a> |
-  <a href="./.github/CONTRIBUTING.md">Contributing</a> |
-  <a href="./.github/SECURITY.md">Security</a> |
-  <a href="./docs/README.md">Docs</a> |
-  <a href="./docs/pages/COLLAB.md">Collaboration</a> |
-  <a href="./docs/meta/ROADMAP.md">Roadmap</a> |
-  <a href="./docs/meta/STYLE_GUIDE.md">Style Guide</a> |
-  <a href="./docs/meta/MOTION_SYSTEM.md">Motion System</a> |
-  <a href="./docs/meta/VISUAL_AUDIT.md">Visual Audit</a> |
-  <a href="./docs/meta/SHOWCASE_STRATEGY.md">Showcase Strategy</a> |
-  <a href="./docs/meta/ASSET_INDEX.md">Asset Index</a>
+  <samp>Governance, navigation, design and content — the documents that keep this profile maintainable. Every card is live.</samp>
 </p>
+
+<table align="center" border="0" cellspacing="10" cellpadding="0">
+<tr>
+<td width="32%" align="center" valign="top">
+  <a href="./.github/CODE_OF_CONDUCT.md"><img src="./docs/assets/svg/meta/code_of_conduct.svg" width="100%" alt="Code of Conduct card — community expectations, safety and the reporting path" /></a>
+</td>
+<td width="32%" align="center" valign="top">
+  <a href="./.github/CONTRIBUTING.md"><img src="./docs/assets/svg/meta/contributing.svg" width="100%" alt="Contributing card — issues, pull requests and review flow" /></a>
+</td>
+<td width="32%" align="center" valign="top">
+  <a href="./.github/SECURITY.md"><img src="./docs/assets/svg/meta/security.svg" width="100%" alt="Security card — security policy, disclosure and trust boundary" /></a>
+</td>
+</tr>
+<tr>
+<td width="32%" align="center" valign="top">
+  <a href="./docs/README.md"><img src="./docs/assets/svg/meta/docs.svg" width="100%" alt="Docs card — documentation maps, guides and page indices" /></a>
+</td>
+<td width="32%" align="center" valign="top">
+  <a href="./docs/pages/COLLAB.md"><img src="./docs/assets/svg/meta/collaboration.svg" width="100%" alt="Collaboration card — fit, working protocol and contact path" /></a>
+</td>
+<td width="32%" align="center" valign="top">
+  <a href="./docs/meta/ROADMAP.md"><img src="./docs/assets/svg/meta/roadmap.svg" width="100%" alt="Roadmap card — near-term milestones and maintenance priorities" /></a>
+</td>
+</tr>
+<tr>
+<td width="32%" align="center" valign="top">
+  <a href="./docs/meta/STYLE_GUIDE.md"><img src="./docs/assets/svg/meta/style_guide.svg" width="100%" alt="Style Guide card — Aurora Signal palette, typography and layout rules" /></a>
+</td>
+<td width="32%" align="center" valign="top">
+  <a href="./docs/meta/MOTION_SYSTEM.md"><img src="./docs/assets/svg/meta/motion_system.svg" width="100%" alt="Motion System card — animation timing, intensity and review rules" /></a>
+</td>
+<td width="32%" align="center" valign="top">
+  <a href="./docs/meta/VISUAL_AUDIT.md"><img src="./docs/assets/svg/meta/visual_audit.svg" width="100%" alt="Visual Audit card — readability and layout quality bar" /></a>
+</td>
+</tr>
+</table>
+
+<table align="center" border="0" cellspacing="10" cellpadding="0">
+<tr>
+<td width="45%" align="center" valign="top">
+  <a href="./docs/meta/SHOWCASE_STRATEGY.md"><img src="./docs/assets/svg/meta/showcase_strategy.svg" width="100%" alt="Showcase Strategy card — profile pitch, launch gate and share map" /></a>
+</td>
+<td width="45%" align="center" valign="top">
+  <a href="./docs/meta/ASSET_INDEX.md"><img src="./docs/assets/svg/meta/asset_index.svg" width="100%" alt="Asset Index card — registry of profile assets, ownership and usage" /></a>
+</td>
+</tr>
+</table>
+
+<p align="center"><i>Clean interfaces, honest metrics, durable systems.</i></p>
+<p align="center">Star the repos if they helped you.</p>
 
 <p align="center">
   <a href="./docs/easter-eggs/easter_egg.md"><img src="./docs/assets/svg/system/divider.svg" width="20px" height="6px" alt="Hidden easter egg link" /></a>

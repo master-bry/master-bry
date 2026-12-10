@@ -20,6 +20,24 @@ This index tracks the SVG assets used by the profile system and what each one do
 | `docs/assets/svg/system/labs_mission_pipeline.svg` | Labs mission visual. |
 | `docs/assets/svg/system/divider.svg` | Section dividers. |
 
+## Profile System Cards
+
+Matched animated card set for the README **Profile system** grid. Every card keeps the shared Aurora rim, a slow signal border, flowing dash routes, a pulsing state node and a live-status indicator. Standard cards are `280×150`; the two wide cards are `420×150`. Keep the motion slow and staggered, and do not flatten these cards into static images.
+
+| Asset | Used for |
+| --- | --- |
+| `docs/assets/svg/meta/code_of_conduct.svg` | Code of Conduct card — governance and reporting path. |
+| `docs/assets/svg/meta/contributing.svg` | Contributing card — issue, PR and review flow. |
+| `docs/assets/svg/meta/security.svg` | Security card — policy, disclosure and trust boundary. |
+| `docs/assets/svg/meta/docs.svg` | Docs card — documentation maps and indices. |
+| `docs/assets/svg/meta/collaboration.svg` | Collaboration card — fit, protocol and contact path. |
+| `docs/assets/svg/meta/roadmap.svg` | Roadmap card — milestones and priorities. |
+| `docs/assets/svg/meta/style_guide.svg` | Style Guide card — palette, type and layout. |
+| `docs/assets/svg/meta/motion_system.svg` | Motion System card — timing, intensity and rules. |
+| `docs/assets/svg/meta/visual_audit.svg` | Visual Audit card — readability and layout bar. |
+| `docs/assets/svg/meta/showcase_strategy.svg` | Showcase Strategy wide card — pitch, launch gate and share map. |
+| `docs/assets/svg/meta/asset_index.svg` | Asset Index wide card — registry, ownership and usage. |
+
 ## Page Headers And Navigation
 
 | Asset | Used for |
