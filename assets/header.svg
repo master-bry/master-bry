@@ -1,4 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img"><title>master-bry header</title><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#0b2540"/></linearGradient>
-<linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#22c55e"/></linearGradient></defs>
-<rect width="1200" height="240" fill="url(#g)"/><rect y="236" width="1200" height="4" fill="url(#a)"><animate attributeName="opacity" values="0.5;1;0.5" dur="12s" repeatCount="indefinite"/></rect>
-<text x="600" y="115" font-family="JetBrains Mono, Consolas, monospace" font-size="64" fill="#e2e8f0" text-anchor="middle" font-weight="700">master-bry</text><text x="600" y="165" font-family="JetBrains Mono, Consolas, monospace" font-size="20" fill="#0ea5e9" text-anchor="middle">Software Engineer | Web &amp; Mobile | Dodoma, Tanzania</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img"><title>master-bry profile header</title><defs>
+  <linearGradient id="bghdr" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050a16"/>
+    <stop offset="0.55" stop-color="#081426"/>
+    <stop offset="1" stop-color="#0a1b32"/>
+  </linearGradient>
+  <linearGradient id="rimhdr" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#22d3ee"/>
+    <stop offset="0.55" stop-color="#3b82f6"/>
+    <stop offset="1" stop-color="#8b5cf6"/>
+  </linearGradient>
+  <linearGradient id="fadehdr" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+    <stop offset="0.2" stop-color="#22d3ee" stop-opacity="0.9"/>
+    <stop offset="0.8" stop-color="#8b5cf6" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="gahdr" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="gbhdr" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="gridhdr" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#22d3ee" stroke-opacity="0.045"/>
+  </pattern>
+  <filter id="glowhdr" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="0" y="0" width="1200" height="240" rx="0" fill="url(#bghdr)"/>
+<rect x="0" y="0" width="1200" height="240" rx="0" fill="url(#gridhdr)"/>
+<ellipse cx="144" cy="19.2" rx="552" ry="180" fill="url(#gahdr)"/>
+<ellipse cx="1104" cy="230.39999999999998" rx="504" ry="187.20000000000002" fill="url(#gbhdr)"/>
+<rect x="0" y="0" width="1200" height="240" rx="0" fill="none" stroke="url(#rimhdr)" stroke-width="1.4" stroke-opacity="0.72"/>
+<rect x="0" y="236" width="1200" height="4" fill="url(#fadehdr)"><animate attributeName="opacity" values="0.55;1;0.55" dur="11s" repeatCount="indefinite"/></rect>
+<g opacity="0.55"><circle cx="120" cy="38" r="1.6" fill="#eaf2ff" opacity="0.28"/><circle cx="260" cy="85" r="1" fill="#eaf2ff" opacity="0.28"/><circle cx="390" cy="132" r="1" fill="#eaf2ff" opacity="0.28"/><circle cx="520" cy="179" r="1.6" fill="#eaf2ff" opacity="0.28"/><circle cx="660" cy="76" r="1" fill="#eaf2ff" opacity="0.28"/><circle cx="790" cy="123" r="1" fill="#eaf2ff" opacity="0.28"/><circle cx="930" cy="170" r="1.6" fill="#eaf2ff" opacity="0.28"/><circle cx="1050" cy="67" r="1" fill="#eaf2ff" opacity="0.28"/></g>
+<path d="M56 44h1" stroke="#22d3ee" stroke-width="24" stroke-linecap="round" opacity="0.75"/>
+<text x="72" y="54" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" fill="#22d3ee" text-anchor="start" letter-spacing="4.2">SOFTWARE ENGINEER / PORTFOLIO</text>
+<text x="72" y="126" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="66" fill="#eaf2ff" text-anchor="start" font-weight="700" letter-spacing="0.6">BRAYAN NGOWI</text>
+<text x="74" y="164" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="15" fill="#93a8c6" text-anchor="start">Web &amp; mobile products  ·  reliable APIs  ·  data pipelines</text>
+<rect x="72" y="190" width="178" height="28" rx="14" fill="#34d399" fill-opacity="0.08" stroke="#34d399" stroke-opacity="0.34"/><circle cx="88" cy="204" r="3.2" fill="#34d399"><animate attributeName="opacity" values="1;0.35;1" dur="6s" repeatCount="indefinite"/></circle><text x="99" y="207.4" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="10" fill="#34d399" letter-spacing="0.8">OPEN TO WORK</text>
+<text x="292" y="209" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="10" fill="#6e86a6" text-anchor="start" letter-spacing="2.2">DODOMA, TANZANIA</text>
+<text x="1128" y="54" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="10" fill="#6e86a6" text-anchor="end" letter-spacing="2.2">GITHUB.COM/MASTER-BRY</text>
+<g transform="translate(944 54)">
+  <rect width="184" height="132" rx="22" fill="#0b1729" fill-opacity="0.72" stroke="url(#rimhdr)" stroke-opacity="0.6"/>
+  <circle cx="92" cy="58" r="48" fill="none" stroke="#22d3ee" stroke-opacity="0.22" stroke-dasharray="5 9"><animateTransform attributeName="transform" type="rotate" from="0 92 58" to="360 92 58" dur="40s" repeatCount="indefinite"/></circle>
+  <circle cx="92" cy="58" r="35" fill="url(#gahdr)"/>
+  <text x="92" y="70" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="36" fill="#22d3ee" text-anchor="middle" font-weight="700" letter-spacing="1">MB</text>
+  <text x="92" y="102" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9" fill="#93a8c6" text-anchor="middle" letter-spacing="2.6">MASTER-BRY</text>
+  <text x="92" y="118" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="7.5" fill="#6e86a6" text-anchor="middle" letter-spacing="1.3">BUILDING SINCE 2023</text>
+</g>
+<path d="M20 38V20H38" fill="none" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1.4" stroke-linecap="round"/><path d="M1162 20H1180V38" fill="none" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1.4" stroke-linecap="round"/><path d="M1180 202V220H1162" fill="none" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1.4" stroke-linecap="round"/><path d="M38 220H20V202" fill="none" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1.4" stroke-linecap="round"/></svg>
