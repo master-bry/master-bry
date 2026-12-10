@@ -45,6 +45,10 @@ Major visuals: SVGs used as navigation, headers, lab cards, project cards, profi
 | Collaboration diagrams | More structured than project cards; signal color per track. |
 | Domain diagrams | Unique compositions for the domain radar and principles. |
 
+## Motion Baseline
+
+Every interactive system, navigation, page and project SVG carries the same liveness baseline: a slow dashed rim (`18s-24s`), a pulsing top hairline (`9.5s-11s`), one traveling signal segment (`15s-18s`) and gently breathing ambient glows (`13s-17s`). Static geometry, labels and footer rules are never moved by the pass, so text stays readable when motion is disabled. Large panels stay calm: the baseline adds flow, not competing local loops.
+
 ## Restraint Rule
 
 Do not add a new major visual if a text section would be clearer.

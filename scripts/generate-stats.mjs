@@ -97,6 +97,10 @@ const display = (x, y, s, size, fill, anchor = "start", bold = false) =>
   `<text x="${x}" y="${y}" ${SANS} font-size="${size}" fill="${fill}" text-anchor="${anchor}"${bold ? ' font-weight="700"' : ""}>${esc(s)}</text>`;
 
 function frame(w, h, id, accent) {
+  const borderDur = id === "tg" ? 24 : 22;
+  const hairDur = id === "tg" ? 11 : 10.5;
+  const sigDur = id === "tg" ? 16.5 : 18;
+  const ambDur = id === "tg" ? 15 : 13;
   return `<defs>
     <linearGradient id="bg${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${C.bg0}"/><stop offset="0.55" stop-color="${C.bg1}"/><stop offset="1" stop-color="${C.bg2}"/></linearGradient>
     <linearGradient id="rim${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${accent}"/><stop offset="0.55" stop-color="${C.blu}"/><stop offset="1" stop-color="${C.vio}"/></linearGradient>
@@ -108,9 +112,12 @@ function frame(w, h, id, accent) {
   </defs>
   <rect x="0.75" y="0.75" width="${w - 1.5}" height="${h - 1.5}" rx="16" fill="url(#bg${id})"/>
   <rect x="0.75" y="0.75" width="${w - 1.5}" height="${h - 1.5}" rx="16" fill="url(#grid${id})"/>
-  <ellipse cx="${w * 0.12}" cy="${h * 0.08}" rx="${w * 0.46}" ry="${h * 0.75}" fill="url(#ga${id})"/>
-  <ellipse cx="${w * 0.92}" cy="${h * 0.96}" rx="${w * 0.42}" ry="${h * 0.78}" fill="url(#gb${id})"/>
+  <ellipse cx="${w * 0.12}" cy="${h * 0.08}" rx="${w * 0.46}" ry="${h * 0.75}" fill="url(#ga${id})"><animate attributeName="opacity" values="0.62;1;0.62" dur="${ambDur}s" repeatCount="indefinite"/></ellipse>
+  <ellipse cx="${w * 0.92}" cy="${h * 0.96}" rx="${w * 0.42}" ry="${h * 0.78}" fill="url(#gb${id})"><animate attributeName="opacity" values="0.62;1;0.62" dur="${ambDur}s" repeatCount="indefinite"/></ellipse>
   <rect x="0.75" y="0.75" width="${w - 1.5}" height="${h - 1.5}" rx="16" fill="none" stroke="url(#rim${id})" stroke-width="1.4" stroke-opacity="0.7"/>
+  <rect x="0.75" y="0.75" width="${w - 1.5}" height="${h - 1.5}" rx="16" fill="none" stroke="url(#rim${id})" stroke-width="1.2" stroke-opacity="0.55" stroke-dasharray="420 150" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-1140" dur="${borderDur}s" repeatCount="indefinite"/></rect>
+  <rect x="18.75" y="1.35" width="${w - 37.5}" height="1.4" rx="0.7" fill="url(#fade${id})" opacity="0.45"><animate attributeName="opacity" values="0.18;0.62;0.18" dur="${hairDur}s" repeatCount="indefinite"/></rect>
+  <rect x="14.75" y="6.75" width="15" height="1.4" rx="0.7" fill="url(#fade${id})" opacity="0.7"><animate attributeName="x" values="14.75;${w - 38.75};14.75" dur="${sigDur}s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.12;0.7;0.12" dur="${sigDur}s" repeatCount="indefinite"/></rect>
   <path d="M18 52V34a16 16 0 0 1 16-16h18M${w - 18} 52V34a16 16 0 0 0-16-16h-18M18 ${h - 52}v18a16 16 0 0 0 16 16h18M${w - 18} ${h - 52}v18a16 16 0 0 1-16 16h-18" fill="none" stroke="${accent}" stroke-opacity="0.3" stroke-width="1.2" stroke-linecap="round"/>`;
 }
 
