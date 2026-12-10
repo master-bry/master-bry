@@ -1,1 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="220" height="300" viewBox="0 0 220 300" role="img"><title>Focus Domains</title><defs><linearGradient id="e14" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#f59e0b"/></linearGradient><pattern id="p14" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#0ea5e9" stroke-opacity="0.05"/></pattern></defs><rect x="1" y="1" width="218" height="298" rx="14" fill="#111c33"/><rect x="1" y="1" width="218" height="298" rx="14" fill="url(#p14)"/><rect x="1" y="1" width="218" height="298" rx="14" fill="none" stroke="url(#e14)" stroke-opacity="0.75" stroke-width="1.8" stroke-dasharray="420 120" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-540" dur="20s" repeatCount="indefinite"/></rect><text x="20" y="38" font-family="JetBrains Mono, Consolas, monospace" font-size="15" fill="#22c55e" text-anchor="start" font-weight="700">Focus Domains</text><rect x="20" y="48" width="40" height="3" fill="#22c55e"/><text x="20" y="86" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#e2e8f0" text-anchor="start">&gt; Web apps</text><text x="20" y="120" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#e2e8f0" text-anchor="start">&gt; REST APIs</text><text x="20" y="154" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#e2e8f0" text-anchor="start">&gt; Mobile apps</text><text x="20" y="188" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#e2e8f0" text-anchor="start">&gt; Auth flows</text><text x="20" y="222" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#e2e8f0" text-anchor="start">&gt; Data pipelines</text><text x="20" y="256" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#e2e8f0" text-anchor="start">&gt; Analytics</text><text x="20" y="290" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#e2e8f0" text-anchor="start">&gt; Applied ML</text><text x="20" y="282" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#94a3b8" text-anchor="start">open page</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="300" viewBox="0 0 220 300" role="img"><title>Focus Domains</title><defs>
+  <linearGradient id="bgpanel08" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050a16"/>
+    <stop offset="0.55" stop-color="#081426"/>
+    <stop offset="1" stop-color="#0a1b32"/>
+  </linearGradient>
+  <linearGradient id="rimpanel08" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#34d399"/>
+    <stop offset="0.55" stop-color="#3b82f6"/>
+    <stop offset="1" stop-color="#8b5cf6"/>
+  </linearGradient>
+  <linearGradient id="fadepanel08" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#34d399" stop-opacity="0"/>
+    <stop offset="0.2" stop-color="#34d399" stop-opacity="0.9"/>
+    <stop offset="0.8" stop-color="#8b5cf6" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="gapanel08" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#34d399" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="gbpanel08" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="gridpanel08" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#22d3ee" stroke-opacity="0.045"/>
+  </pattern>
+  <filter id="glowpanel08" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="0.75" y="0.75" width="218.5" height="298.5" rx="16" fill="url(#bgpanel08)"/>
+<rect x="0.75" y="0.75" width="218.5" height="298.5" rx="16" fill="url(#gridpanel08)"/>
+<ellipse cx="26.4" cy="24" rx="101.2" ry="225" fill="url(#gapanel08)"/>
+<ellipse cx="202.4" cy="288" rx="92.39999999999999" ry="234" fill="url(#gbpanel08)"/>
+<rect x="0.75" y="0.75" width="218.5" height="298.5" rx="16" fill="none" stroke="url(#rimpanel08)" stroke-width="1.4" stroke-opacity="0.72"/>
+<text x="20" y="26" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#34d399" text-anchor="start" letter-spacing="2.2">MENU / 08</text>
+<text x="20" y="54" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="18" fill="#eaf2ff" text-anchor="start" font-weight="700">Focus Domains</text>
+<path d="M20 64h36" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+<text x="20" y="92" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6e86a6" text-anchor="start">01</text><text x="42" y="92" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="12" fill="#eaf2ff" text-anchor="start">Web apps</text><path d="M198 88h8m-4-4 4 4-4 4" fill="none" stroke="#34d399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="20" y="120" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6e86a6" text-anchor="start">02</text><text x="42" y="120" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="12" fill="#eaf2ff" text-anchor="start">REST APIs</text><path d="M198 116h8m-4-4 4 4-4 4" fill="none" stroke="#34d399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="20" y="148" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6e86a6" text-anchor="start">03</text><text x="42" y="148" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="12" fill="#eaf2ff" text-anchor="start">Mobile apps</text><path d="M198 144h8m-4-4 4 4-4 4" fill="none" stroke="#34d399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="20" y="176" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6e86a6" text-anchor="start">04</text><text x="42" y="176" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="12" fill="#eaf2ff" text-anchor="start">Auth flows</text><path d="M198 172h8m-4-4 4 4-4 4" fill="none" stroke="#34d399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="20" y="204" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6e86a6" text-anchor="start">05</text><text x="42" y="204" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="12" fill="#eaf2ff" text-anchor="start">Data pipelines</text><path d="M198 200h8m-4-4 4 4-4 4" fill="none" stroke="#34d399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="20" y="232" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6e86a6" text-anchor="start">06</text><text x="42" y="232" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="12" fill="#eaf2ff" text-anchor="start">Analytics</text><path d="M198 228h8m-4-4 4 4-4 4" fill="none" stroke="#34d399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="20" y="260" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6e86a6" text-anchor="start">07</text><text x="42" y="260" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="12" fill="#eaf2ff" text-anchor="start">Applied ML</text><path d="M198 256h8m-4-4 4 4-4 4" fill="none" stroke="#34d399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 268h180" stroke="#1b304c" stroke-width="1"/>
+<text x="20" y="288" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9" fill="#34d399" text-anchor="start" letter-spacing="1.4">OPEN PAGE</text>
+<path d="M198 284h10m-4-4 4 4-4 4" fill="none" stroke="#34d399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
