@@ -1,1 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="140" viewBox="0 0 280 140" role="img"><title>Mobile Lab</title><defs><linearGradient id="e7" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#f59e0b"/></linearGradient><pattern id="p7" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#0ea5e9" stroke-opacity="0.05"/></pattern></defs><rect x="1" y="1" width="278" height="138" rx="14" fill="#111c33"/><rect x="1" y="1" width="278" height="138" rx="14" fill="url(#p7)"/><rect x="1" y="1" width="278" height="138" rx="14" fill="none" stroke="url(#e7)" stroke-opacity="0.75" stroke-width="1.8" stroke-dasharray="420 120" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-540" dur="20s" repeatCount="indefinite"/></rect><rect x="20" y="24" width="36" height="4" rx="2" fill="#22c55e"/><text x="20" y="64" font-family="JetBrains Mono, Consolas, monospace" font-size="22" fill="#e2e8f0" text-anchor="start" font-weight="700">Mobile Lab</text><text x="20" y="92" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#94a3b8" text-anchor="start">Flutter | Kotlin | React Native</text><text x="20" y="120" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#22c55e" text-anchor="start">open repositories &gt;</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="140" viewBox="0 0 280 140" role="img"><title>Mobile Lab</title><defs>
+  <linearGradient id="bgmobilelab" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050a16"/>
+    <stop offset="0.55" stop-color="#081426"/>
+    <stop offset="1" stop-color="#0a1b32"/>
+  </linearGradient>
+  <linearGradient id="rimmobilelab" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#34d399"/>
+    <stop offset="0.55" stop-color="#3b82f6"/>
+    <stop offset="1" stop-color="#8b5cf6"/>
+  </linearGradient>
+  <linearGradient id="fademobilelab" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#34d399" stop-opacity="0"/>
+    <stop offset="0.2" stop-color="#34d399" stop-opacity="0.9"/>
+    <stop offset="0.8" stop-color="#8b5cf6" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="gamobilelab" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#34d399" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="gbmobilelab" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="gridmobilelab" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#22d3ee" stroke-opacity="0.045"/>
+  </pattern>
+  <filter id="glowmobilelab" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="0.75" y="0.75" width="278.5" height="138.5" rx="16" fill="url(#bgmobilelab)"/>
+<rect x="0.75" y="0.75" width="278.5" height="138.5" rx="16" fill="url(#gridmobilelab)"/>
+<ellipse cx="33.6" cy="11.200000000000001" rx="128.8" ry="105" fill="url(#gamobilelab)"/>
+<ellipse cx="257.6" cy="134.4" rx="117.6" ry="109.2" fill="url(#gbmobilelab)"/>
+<rect x="0.75" y="0.75" width="278.5" height="138.5" rx="16" fill="none" stroke="url(#rimmobilelab)" stroke-width="1.4" stroke-opacity="0.72"/>
+<text x="20" y="26" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#34d399" text-anchor="start" letter-spacing="2.2">LAB / 02</text>
+<text x="260" y="26" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="7.5" fill="#6e86a6" text-anchor="end" letter-spacing="1.4">MOBILE LAB</text>
+<g transform="translate(20 42)">
+  <rect width="40" height="40" rx="12" fill="#34d399" fill-opacity="0.09" stroke="#34d399" stroke-opacity="0.3"/>
+  <g transform="translate(0 0)" color="#34d399"><rect x="13" y="8" width="14" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M18 12h4M20 27h0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></g>
+</g>
+<text x="74" y="62" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="19" fill="#eaf2ff" text-anchor="start" font-weight="700">Mobile Lab</text>
+<text x="74" y="82" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="10" fill="#93a8c6" text-anchor="start">Flutter · Kotlin · RN</text>
+<text x="20" y="118" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6e86a6" text-anchor="start" letter-spacing="1.2">IOS / ANDROID</text>
+<text x="260" y="118" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9" fill="#34d399" text-anchor="end" letter-spacing="1.2">OPEN REPOS</text>
+<path d="M250 114h10m-4-4 4 4-4 4" fill="none" stroke="#34d399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 128h240" stroke="#1b304c" stroke-width="1"/></svg>

@@ -1,1 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="6" viewBox="0 0 900 6" role="img"><title>divider</title><defs><linearGradient id="d" x1="0" x2="1"><stop offset="0" stop-color="#0ea5e9" stop-opacity="0"/><stop offset="0.5" stop-color="#0ea5e9"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></linearGradient></defs><rect y="2" width="900" height="2" fill="url(#d)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="6" viewBox="0 0 900 6" role="img"><title>Section divider</title><defs>
+  <linearGradient id="bgdivider" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050a16"/>
+    <stop offset="0.55" stop-color="#081426"/>
+    <stop offset="1" stop-color="#0a1b32"/>
+  </linearGradient>
+  <linearGradient id="rimdivider" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#22d3ee"/>
+    <stop offset="0.55" stop-color="#3b82f6"/>
+    <stop offset="1" stop-color="#8b5cf6"/>
+  </linearGradient>
+  <linearGradient id="fadedivider" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+    <stop offset="0.2" stop-color="#22d3ee" stop-opacity="0.9"/>
+    <stop offset="0.8" stop-color="#8b5cf6" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="gadivider" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="gbdivider" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="griddivider" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#22d3ee" stroke-opacity="0.045"/>
+  </pattern>
+  <filter id="glowdivider" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect y="2.2" width="900" height="1.4" fill="url(#fadedivider)"/>
+<path d="M450 0.4 453 3l-3 2.6L447 3Z" fill="#22d3ee" opacity="0.9"/>
+<circle cx="424" cy="3" r="1" fill="#22d3ee" opacity="0.7"/>
+<circle cx="476" cy="3" r="1" fill="#8b5cf6" opacity="0.7"/></svg>

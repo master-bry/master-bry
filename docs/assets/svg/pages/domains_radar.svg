@@ -1,1 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img"><title>Core domains map</title><defs><linearGradient id="e17" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#22c55e"/></linearGradient><pattern id="p17" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#0ea5e9" stroke-opacity="0.05"/></pattern></defs><rect x="1" y="1" width="898" height="328" rx="14" fill="#111c33"/><rect x="1" y="1" width="898" height="328" rx="14" fill="url(#p17)"/><rect x="1" y="1" width="898" height="328" rx="14" fill="none" stroke="url(#e17)" stroke-opacity="0.75" stroke-width="1.8" stroke-dasharray="420 120" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-540" dur="22s" repeatCount="indefinite"/></rect><text x="30" y="34" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#94a3b8" text-anchor="start">DOMAIN MAP</text><polygon points="450.0,125.0 488.0,152.6 473.5,197.4 426.5,197.4 412.0,152.6" fill="none" stroke="#1e293b"/><polygon points="450.0,85.0 526.1,140.3 497.0,229.7 403.0,229.7 373.9,140.3" fill="none" stroke="#1e293b"/><polygon points="450.0,45.0 564.1,127.9 520.5,262.1 379.5,262.1 335.9,127.9" fill="none" stroke="#1e293b"/><line x1="450" y1="165" x2="450.0" y2="45.0" stroke="#1e293b"/><circle cx="450.0" cy="45.0" r="6" fill="#0ea5e9"/><text x="450.0" y="24.0" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle" font-weight="700">Web apps</text><line x1="450" y1="165" x2="564.1" y2="127.9" stroke="#1e293b"/><circle cx="564.1" cy="127.9" r="6" fill="#22c55e"/><text x="588.9" y="124.9" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#e2e8f0" text-anchor="start" font-weight="700">Backend APIs</text><line x1="450" y1="165" x2="520.5" y2="262.1" stroke="#1e293b"/><circle cx="520.5" cy="262.1" r="6" fill="#f59e0b"/><text x="535.8" y="288.1" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#e2e8f0" text-anchor="start" font-weight="700">Mobile apps</text><line x1="450" y1="165" x2="379.5" y2="262.1" stroke="#1e293b"/><circle cx="379.5" cy="262.1" r="6" fill="#0ea5e9"/><text x="364.2" y="288.1" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#e2e8f0" text-anchor="end" font-weight="700">Data pipelines</text><line x1="450" y1="165" x2="335.9" y2="127.9" stroke="#1e293b"/><circle cx="335.9" cy="127.9" r="6" fill="#22c55e"/><text x="311.1" y="124.9" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#e2e8f0" text-anchor="end" font-weight="700">Applied ML</text><circle cx="450" cy="165" r="30" fill="#0f172a" stroke="#0ea5e9"/><text x="450" y="169" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#0ea5e9" text-anchor="middle" font-weight="700">SWE</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img"><title>Core domains map</title><defs>
+  <linearGradient id="bgradar" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050a16"/>
+    <stop offset="0.55" stop-color="#081426"/>
+    <stop offset="1" stop-color="#0a1b32"/>
+  </linearGradient>
+  <linearGradient id="rimradar" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8b5cf6"/>
+    <stop offset="0.55" stop-color="#3b82f6"/>
+    <stop offset="1" stop-color="#8b5cf6"/>
+  </linearGradient>
+  <linearGradient id="faderadar" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity="0"/>
+    <stop offset="0.2" stop-color="#8b5cf6" stop-opacity="0.9"/>
+    <stop offset="0.8" stop-color="#8b5cf6" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="garadar" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="gbradar" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="gridradar" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#22d3ee" stroke-opacity="0.045"/>
+  </pattern>
+  <filter id="glowradar" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="0.75" y="0.75" width="898.5" height="328.5" rx="18" fill="url(#bgradar)"/>
+<rect x="0.75" y="0.75" width="898.5" height="328.5" rx="18" fill="url(#gridradar)"/>
+<ellipse cx="108" cy="26.400000000000002" rx="414" ry="247.5" fill="url(#garadar)"/>
+<ellipse cx="828" cy="316.8" rx="378" ry="257.40000000000003" fill="url(#gbradar)"/>
+<rect x="0.75" y="0.75" width="898.5" height="328.5" rx="18" fill="none" stroke="url(#rimradar)" stroke-width="1.4" stroke-opacity="0.72"/>
+<path d="M18 32V18H32" fill="none" stroke="#22d3ee" stroke-opacity="0.3" stroke-width="1.4" stroke-linecap="round"/><path d="M868 18H882V32" fill="none" stroke="#22d3ee" stroke-opacity="0.3" stroke-width="1.4" stroke-linecap="round"/><path d="M882 298V312H868" fill="none" stroke="#22d3ee" stroke-opacity="0.3" stroke-width="1.4" stroke-linecap="round"/><path d="M32 312H18V298" fill="none" stroke="#22d3ee" stroke-opacity="0.3" stroke-width="1.4" stroke-linecap="round"/>
+<text x="32" y="34" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="10" fill="#22d3ee" text-anchor="start" letter-spacing="2.4">DOMAIN MAP / RADAR</text>
+<text x="868" y="34" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6e86a6" text-anchor="end" letter-spacing="1.4">5 AXES / 1 SYSTEM</text>
+<polygon points="420,135 462.7975432332819,166.09423525312738 446.4503363531613,216.40576474687265 393.5496636468387,216.40576474687265 377.2024567667181,166.09423525312735" fill="none" stroke="#1b304c" stroke-width="1"/><polygon points="420,95 500.83980388508803,153.73355547812946 469.96174644486024,248.76644452187054 370.0382535551398,248.76644452187054 339.16019611491197,153.73355547812943" fill="none" stroke="#1b304c" stroke-width="1"/><polygon points="420,55 538.8820645368942,141.37287570313157 493.47315653655915,281.12712429686843 346.52684346344085,281.12712429686843 301.1179354631058,141.37287570313154" fill="none" stroke="#1b304c" stroke-width="1"/><line x1="420" y1="180" x2="420" y2="55" stroke="#1b304c" stroke-width="1"/><line x1="420" y1="180" x2="538.8820645368942" y2="141.37287570313157" stroke="#1b304c" stroke-width="1"/><line x1="420" y1="180" x2="493.47315653655915" y2="281.12712429686843" stroke="#1b304c" stroke-width="1"/><line x1="420" y1="180" x2="346.52684346344085" y2="281.12712429686843" stroke="#1b304c" stroke-width="1"/><line x1="420" y1="180" x2="301.1179354631058" y2="141.37287570313154" stroke="#1b304c" stroke-width="1"/>
+<polygon points="420,61.25 517.4832929202532,148.3257580765679 484.65637775217203,268.9918693812442 367.09932729367745,252.81152949374527 351.0484025686014,157.5962679078163" fill="url(#garadar)" stroke="#8b5cf6" stroke-opacity="0.75" stroke-width="1.6"/>
+<polygon points="420,61.25 517.4832929202532,148.3257580765679 484.65637775217203,268.9918693812442 367.09932729367745,252.81152949374527 351.0484025686014,157.5962679078163" fill="#8b5cf6" fill-opacity="0.05"/>
+<circle cx="420" cy="61.25" r="5" fill="#22d3ee" filter="url(#glowradar)"/><circle cx="420" cy="61.25" r="9" fill="#22d3ee" fill-opacity="0.1"/><circle cx="517.4832929202532" cy="148.3257580765679" r="5" fill="#3b82f6" filter="url(#glowradar)"/><circle cx="517.4832929202532" cy="148.3257580765679" r="9" fill="#3b82f6" fill-opacity="0.1"/><circle cx="484.65637775217203" cy="268.9918693812442" r="5" fill="#34d399" filter="url(#glowradar)"/><circle cx="484.65637775217203" cy="268.9918693812442" r="9" fill="#34d399" fill-opacity="0.1"/><circle cx="367.09932729367745" cy="252.81152949374527" r="5" fill="#fbbf24" filter="url(#glowradar)"/><circle cx="367.09932729367745" cy="252.81152949374527" r="9" fill="#fbbf24" fill-opacity="0.1"/><circle cx="351.0484025686014" cy="157.5962679078163" r="5" fill="#8b5cf6" filter="url(#glowradar)"/><circle cx="351.0484025686014" cy="157.5962679078163" r="9" fill="#8b5cf6" fill-opacity="0.1"/>
+<circle cx="420" cy="180" r="28" fill="#0b1729" stroke="#22d3ee" stroke-opacity="0.45"/>
+<text x="420" y="184" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="10" fill="#22d3ee" text-anchor="middle" font-weight="700" letter-spacing="1">SWE</text>
+<text x="420" y="33.25" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#eaf2ff" text-anchor="middle" font-weight="700">Web apps</text><text x="544.1128753765175" y="139.67328223406935" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#eaf2ff" text-anchor="start" font-weight="700">Backend APIs</text><text x="501.1143648163613" y="305.64434522374273" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#eaf2ff" text-anchor="start" font-weight="700">Mobile apps</text><text x="350.64134022948815" y="289.4640053362438" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#eaf2ff" text-anchor="end" font-weight="700">Data pipelines</text><text x="324.4188201123371" y="148.94379206531775" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#eaf2ff" text-anchor="end" font-weight="700">Applied ML</text>
+<g transform="translate(690 96)">
+  <rect width="178" height="126" rx="14" fill="#0b1729" fill-opacity="0.72" stroke="#22d3ee" stroke-opacity="0.18"/>
+  <text x="18" y="24" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#22d3ee" text-anchor="start" letter-spacing="1.8">STACK SHAPE</text>
+  <text x="18" y="50" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#eaf2ff" text-anchor="start">applications first</text>
+  <text x="18" y="72" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#eaf2ff" text-anchor="start">APIs as backbone</text>
+  <text x="18" y="94" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#eaf2ff" text-anchor="start">data as support</text>
+  <text x="18" y="114" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6e86a6" text-anchor="start">clean, honest, durable</text>
+</g>
+<text x="450" y="316" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9" fill="#6e86a6" text-anchor="middle" letter-spacing="0.6">where interfaces, backends and data meet</text></svg>

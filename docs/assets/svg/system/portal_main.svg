@@ -1,1 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img"><title>master-bry portal</title><defs><linearGradient id="e5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#22c55e"/></linearGradient><pattern id="p5" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#0ea5e9" stroke-opacity="0.05"/></pattern></defs><rect x="1" y="1" width="898" height="218" rx="14" fill="#111c33"/><rect x="1" y="1" width="898" height="218" rx="14" fill="url(#p5)"/><rect x="1" y="1" width="898" height="218" rx="14" fill="none" stroke="url(#e5)" stroke-opacity="0.75" stroke-width="1.8" stroke-dasharray="420 120" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-540" dur="22s" repeatCount="indefinite"/></rect><text x="32" y="50" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#94a3b8" text-anchor="start">PORTAL / master-bry</text><text x="32" y="100" font-family="JetBrains Mono, Consolas, monospace" font-size="34" fill="#e2e8f0" text-anchor="start" font-weight="700">Brayan Ngowi</text><text x="32" y="134" font-family="JetBrains Mono, Consolas, monospace" font-size="16" fill="#0ea5e9" text-anchor="start">Software Engineer - React, Laravel, Spring Boot, Flutter</text><text x="32" y="168" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#94a3b8" text-anchor="start">BSc. Software Engineering, UDOM | Dodoma, Tanzania</text><circle cx="40" cy="195" r="5" fill="#22c55e"><animate attributeName="r" values="5;7;5" dur="8s" repeatCount="indefinite"/></circle><text x="56" y="200" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#22c55e" text-anchor="start">open to new opportunities</text><rect x="640" y="60" width="220" height="110" rx="8" fill="#0f172a" stroke="#0ea5e9" stroke-opacity="0.6"/><text x="660" y="90" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#94a3b8" text-anchor="start">focus</text><text x="660" y="112" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#e2e8f0" text-anchor="start">web apps, APIs</text><text x="660" y="140" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#94a3b8" text-anchor="start">secondary</text><text x="660" y="160" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#e2e8f0" text-anchor="start">data engineering</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img"><title>master-bry portal</title><defs>
+  <linearGradient id="bgportal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050a16"/>
+    <stop offset="0.55" stop-color="#081426"/>
+    <stop offset="1" stop-color="#0a1b32"/>
+  </linearGradient>
+  <linearGradient id="rimportal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#22d3ee"/>
+    <stop offset="0.55" stop-color="#3b82f6"/>
+    <stop offset="1" stop-color="#8b5cf6"/>
+  </linearGradient>
+  <linearGradient id="fadeportal" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+    <stop offset="0.2" stop-color="#22d3ee" stop-opacity="0.9"/>
+    <stop offset="0.8" stop-color="#8b5cf6" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="gaportal" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="gbportal" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="gridportal" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#22d3ee" stroke-opacity="0.045"/>
+  </pattern>
+  <filter id="glowportal" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="0.75" y="0.75" width="898.5" height="218.5" rx="18" fill="url(#bgportal)"/>
+<rect x="0.75" y="0.75" width="898.5" height="218.5" rx="18" fill="url(#gridportal)"/>
+<ellipse cx="108" cy="17.6" rx="414" ry="165" fill="url(#gaportal)"/>
+<ellipse cx="828" cy="211.2" rx="378" ry="171.6" fill="url(#gbportal)"/>
+<rect x="0.75" y="0.75" width="898.5" height="218.5" rx="18" fill="none" stroke="url(#rimportal)" stroke-width="1.4" stroke-opacity="0.72"/>
+<path d="M18 32V18H32" fill="none" stroke="#22d3ee" stroke-opacity="0.34" stroke-width="1.4" stroke-linecap="round"/><path d="M868 18H882V32" fill="none" stroke="#22d3ee" stroke-opacity="0.34" stroke-width="1.4" stroke-linecap="round"/><path d="M882 188V202H868" fill="none" stroke="#22d3ee" stroke-opacity="0.34" stroke-width="1.4" stroke-linecap="round"/><path d="M32 202H18V188" fill="none" stroke="#22d3ee" stroke-opacity="0.34" stroke-width="1.4" stroke-linecap="round"/>
+<text x="36" y="40" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="10" fill="#22d3ee" text-anchor="start" letter-spacing="2.6">PORTAL / 01 — IDENTITY</text>
+<text x="36" y="96" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="36" fill="#eaf2ff" text-anchor="start" font-weight="700">Brayan Ngowi</text>
+<text x="38" y="126" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="14" fill="#93a8c6" text-anchor="start">Software Engineer  ·  Web, Mobile &amp; Data</text>
+<text x="38" y="152" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#6e86a6" text-anchor="start">BSc Software Engineering, UDOM  ·  Dodoma, Tanzania</text>
+<rect x="36" y="172" width="224" height="28" rx="14" fill="#34d399" fill-opacity="0.08" stroke="#34d399" stroke-opacity="0.34"/><circle cx="52" cy="186" r="3.2" fill="#34d399"><animate attributeName="opacity" values="1;0.35;1" dur="6s" repeatCount="indefinite"/></circle><text x="63" y="189.4" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9" fill="#34d399" letter-spacing="0.8">OPEN TO NEW OPPORTUNITIES</text>
+<g transform="translate(614 42)">
+  <rect width="250" height="136" rx="18" fill="#0b1729" fill-opacity="0.78" stroke="#22d3ee" stroke-opacity="0.22"/>
+  <rect x="1" y="1" width="248" height="134" rx="17" fill="none" stroke="url(#rimportal)" stroke-opacity="0.25"/>
+  <text x="20" y="28" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9" fill="#22d3ee" text-anchor="start" letter-spacing="2.4">FOCUS</text>
+  <path d="M20 38h34" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"/>
+  <text x="20" y="62" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9" fill="#6e86a6" text-anchor="start">01</text>
+  <text x="46" y="62" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#eaf2ff" text-anchor="start">Web &amp; mobile apps</text>
+  <text x="20" y="90" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9" fill="#6e86a6" text-anchor="start">02</text>
+  <text x="46" y="90" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#eaf2ff" text-anchor="start">REST APIs &amp; auth</text>
+  <text x="20" y="118" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9" fill="#6e86a6" text-anchor="start">03</text>
+  <text x="46" y="118" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="12.5" fill="#eaf2ff" text-anchor="start">Data pipelines</text>
+</g>
+<text x="838" y="205" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9" fill="#6e86a6" text-anchor="end" letter-spacing="1.4">PROFILE / v2026</text></svg>

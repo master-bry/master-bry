@@ -1,1 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img"><title>Launch console</title><defs><linearGradient id="e10" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#f59e0b"/></linearGradient><pattern id="p10" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#0ea5e9" stroke-opacity="0.05"/></pattern></defs><rect x="1" y="1" width="898" height="188" rx="14" fill="#111c33"/><rect x="1" y="1" width="898" height="188" rx="14" fill="url(#p10)"/><rect x="1" y="1" width="898" height="188" rx="14" fill="none" stroke="url(#e10)" stroke-opacity="0.75" stroke-width="1.8" stroke-dasharray="420 120" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-540" dur="22s" repeatCount="indefinite"/></rect><text x="30" y="36" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#94a3b8" text-anchor="start">LAUNCH CONSOLE</text><circle cx="40" cy="71" r="4" fill="#22c55e"><animate attributeName="r" values="4;6;4" dur="10s" repeatCount="indefinite"/></circle><text x="60" y="76" font-family="JetBrains Mono, Consolas, monospace" font-size="15" fill="#0ea5e9" text-anchor="start">system:</text><text x="210" y="76" font-family="JetBrains Mono, Consolas, monospace" font-size="15" fill="#e2e8f0" text-anchor="start">master-bry online</text><circle cx="40" cy="99" r="4" fill="#0ea5e9"><animate attributeName="r" values="4;6;4" dur="10s" repeatCount="indefinite"/></circle><text x="60" y="104" font-family="JetBrains Mono, Consolas, monospace" font-size="15" fill="#0ea5e9" text-anchor="start">labs:</text><text x="210" y="104" font-family="JetBrains Mono, Consolas, monospace" font-size="15" fill="#e2e8f0" text-anchor="start">web / mobile / data active</text><circle cx="40" cy="127" r="4" fill="#f59e0b"><animate attributeName="r" values="4;6;4" dur="10s" repeatCount="indefinite"/></circle><text x="60" y="132" font-family="JetBrains Mono, Consolas, monospace" font-size="15" fill="#0ea5e9" text-anchor="start">collaboration:</text><text x="210" y="132" font-family="JetBrains Mono, Consolas, monospace" font-size="15" fill="#e2e8f0" text-anchor="start">open to new opportunities</text><circle cx="40" cy="155" r="4" fill="#94a3b8"><animate attributeName="r" values="4;6;4" dur="10s" repeatCount="indefinite"/></circle><text x="60" y="160" font-family="JetBrains Mono, Consolas, monospace" font-size="15" fill="#0ea5e9" text-anchor="start">location:</text><text x="210" y="160" font-family="JetBrains Mono, Consolas, monospace" font-size="15" fill="#e2e8f0" text-anchor="start">Dodoma, Tanzania</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img"><title>Launch console</title><defs>
+  <linearGradient id="bgconsole" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050a16"/>
+    <stop offset="0.55" stop-color="#081426"/>
+    <stop offset="1" stop-color="#0a1b32"/>
+  </linearGradient>
+  <linearGradient id="rimconsole" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#34d399"/>
+    <stop offset="0.55" stop-color="#3b82f6"/>
+    <stop offset="1" stop-color="#8b5cf6"/>
+  </linearGradient>
+  <linearGradient id="fadeconsole" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#34d399" stop-opacity="0"/>
+    <stop offset="0.2" stop-color="#34d399" stop-opacity="0.9"/>
+    <stop offset="0.8" stop-color="#8b5cf6" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="gaconsole" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#34d399" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="gbconsole" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="gridconsole" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#22d3ee" stroke-opacity="0.045"/>
+  </pattern>
+  <filter id="glowconsole" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="0.75" y="0.75" width="898.5" height="188.5" rx="16" fill="url(#bgconsole)"/>
+<rect x="0.75" y="0.75" width="898.5" height="188.5" rx="16" fill="url(#gridconsole)"/>
+<ellipse cx="108" cy="15.200000000000001" rx="414" ry="142.5" fill="url(#gaconsole)"/>
+<ellipse cx="828" cy="182.4" rx="378" ry="148.20000000000002" fill="url(#gbconsole)"/>
+<rect x="0.75" y="0.75" width="898.5" height="188.5" rx="16" fill="none" stroke="url(#rimconsole)" stroke-width="1.4" stroke-opacity="0.72"/>
+<rect x="1" y="1" width="898" height="36" rx="15" fill="#0e1e35" fill-opacity="0.85"/>
+<path d="M1 36h898" stroke="#1b304c"/>
+<circle cx="24" cy="18" r="3.5" fill="#fb7185" opacity="0.8"/>
+<circle cx="38" cy="18" r="3.5" fill="#fbbf24" opacity="0.8"/>
+<circle cx="52" cy="18" r="3.5" fill="#34d399" opacity="0.8"/>
+<text x="74" y="22" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9" fill="#93a8c6" text-anchor="start" letter-spacing="1.2">master-bry — launch.console</text>
+<circle cx="736" cy="18" r="3.5" fill="#34d399"><animate attributeName="opacity" values="1;0.35;1" dur="6s" repeatCount="indefinite"/></circle><text x="747" y="22" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#34d399" text-anchor="start" letter-spacing="0.6">ONLINE</text>
+<text x="868" y="22" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8" fill="#6e86a6" text-anchor="end" letter-spacing="1.2">v2026.1</text>
+<text x="24" y="62" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="10" fill="#22d3ee" text-anchor="start">~$ status --all</text>
+<circle cx="30" cy="86" r="3" fill="#34d399"><animate attributeName="opacity" values="1;0.4;1" dur="7s" repeatCount="indefinite"/></circle><text x="46" y="90" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" fill="#22d3ee" text-anchor="start">system:</text><text x="190" y="90" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#eaf2ff" text-anchor="start">master-bry online</text><circle cx="30" cy="111" r="3" fill="#22d3ee"><animate attributeName="opacity" values="1;0.4;1" dur="7s" repeatCount="indefinite"/></circle><text x="46" y="115" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" fill="#22d3ee" text-anchor="start">labs:</text><text x="190" y="115" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#eaf2ff" text-anchor="start">web / mobile / data active</text><circle cx="30" cy="136" r="3" fill="#fbbf24"><animate attributeName="opacity" values="1;0.4;1" dur="7s" repeatCount="indefinite"/></circle><text x="46" y="140" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" fill="#22d3ee" text-anchor="start">collaboration:</text><text x="190" y="140" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#eaf2ff" text-anchor="start">open to new opportunities</text><circle cx="30" cy="161" r="3" fill="#8b5cf6"><animate attributeName="opacity" values="1;0.4;1" dur="7s" repeatCount="indefinite"/></circle><text x="46" y="165" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" fill="#22d3ee" text-anchor="start">location:</text><text x="190" y="165" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#eaf2ff" text-anchor="start">Dodoma, Tanzania</text>
+<text x="866" y="180" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6e86a6" text-anchor="end" letter-spacing="1.2">no noise, just signal</text></svg>

@@ -1,1 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img"><title>Good fit and poor fit</title><defs><linearGradient id="e20" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#22c55e"/></linearGradient><pattern id="p20" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#0ea5e9" stroke-opacity="0.05"/></pattern></defs><rect x="1" y="1" width="898" height="268" rx="14" fill="#111c33"/><rect x="1" y="1" width="898" height="268" rx="14" fill="url(#p20)"/><rect x="1" y="1" width="898" height="268" rx="14" fill="none" stroke="url(#e20)" stroke-opacity="0.75" stroke-width="1.8" stroke-dasharray="420 120" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-540" dur="22s" repeatCount="indefinite"/></rect><text x="30" y="34" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#94a3b8" text-anchor="start">FIT MATRIX</text><rect x="30" y="54" width="400" height="190" rx="8" fill="#0f172a" stroke="#22c55e" stroke-opacity="0.6"/><rect x="470" y="54" width="400" height="190" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-opacity="0.6"/><text x="50" y="84" font-family="JetBrains Mono, Consolas, monospace" font-size="16" fill="#22c55e" text-anchor="start" font-weight="700">Good fit</text><text x="490" y="84" font-family="JetBrains Mono, Consolas, monospace" font-size="16" fill="#f59e0b" text-anchor="start" font-weight="700">Poor fit</text><text x="50" y="120" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#e2e8f0" text-anchor="start">+ A concrete problem to solve</text><text x="50" y="150" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#e2e8f0" text-anchor="start">+ Defined scope and timeline</text><text x="50" y="180" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#e2e8f0" text-anchor="start">+ A small first milestone</text><text x="50" y="210" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#e2e8f0" text-anchor="start">+ Repo, demo or notes to start from</text><text x="490" y="120" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#e2e8f0" text-anchor="start">- Only a vague idea, no scope</text><text x="490" y="150" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#e2e8f0" text-anchor="start">- No technical path yet</text><text x="490" y="180" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#e2e8f0" text-anchor="start">- Everything is urgent, nothing planned</text><text x="490" y="210" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#e2e8f0" text-anchor="start">- No way to review or test results</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img"><title>Good fit and poor fit</title><defs>
+  <linearGradient id="bgfit" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050a16"/>
+    <stop offset="0.55" stop-color="#081426"/>
+    <stop offset="1" stop-color="#0a1b32"/>
+  </linearGradient>
+  <linearGradient id="rimfit" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#34d399"/>
+    <stop offset="0.55" stop-color="#3b82f6"/>
+    <stop offset="1" stop-color="#8b5cf6"/>
+  </linearGradient>
+  <linearGradient id="fadefit" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#34d399" stop-opacity="0"/>
+    <stop offset="0.2" stop-color="#34d399" stop-opacity="0.9"/>
+    <stop offset="0.8" stop-color="#8b5cf6" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="gafit" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#34d399" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="gbfit" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="gridfit" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#22d3ee" stroke-opacity="0.045"/>
+  </pattern>
+  <filter id="glowfit" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="0.75" y="0.75" width="898.5" height="268.5" rx="18" fill="url(#bgfit)"/>
+<rect x="0.75" y="0.75" width="898.5" height="268.5" rx="18" fill="url(#gridfit)"/>
+<ellipse cx="108" cy="21.6" rx="414" ry="202.5" fill="url(#gafit)"/>
+<ellipse cx="828" cy="259.2" rx="378" ry="210.6" fill="url(#gbfit)"/>
+<rect x="0.75" y="0.75" width="898.5" height="268.5" rx="18" fill="none" stroke="url(#rimfit)" stroke-width="1.4" stroke-opacity="0.72"/>
+<text x="30" y="34" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="10" fill="#22d3ee" text-anchor="start" letter-spacing="2.4">FIT MATRIX</text>
+<text x="870" y="34" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6e86a6" text-anchor="end" letter-spacing="1.4">GOOD SIGNAL / BAD SIGNAL</text>
+<rect x="30" y="54" width="400" height="194" rx="16" fill="#0b1729" stroke="#34d399" stroke-opacity="0.32"/>
+<rect x="470" y="54" width="400" height="194" rx="16" fill="#0b1729" stroke="#fb7185" stroke-opacity="0.32"/>
+<rect x="30" y="54" width="400" height="2" rx="1" fill="#34d399" opacity="0.8"/>
+<rect x="470" y="54" width="400" height="2" rx="1" fill="#fb7185" opacity="0.8"/>
+<text x="52" y="86" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="17" fill="#34d399" text-anchor="start" font-weight="700">Good fit</text>
+<text x="492" y="86" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="17" fill="#fb7185" text-anchor="start" font-weight="700">Poor fit</text>
+<circle cx="54" cy="118" r="7" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.5"/><path d="M51 118l2 2 4-5" fill="none" stroke="#34d399" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><text x="72" y="122" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" fill="#eaf2ff" text-anchor="start">A concrete problem to solve</text><circle cx="54" cy="147" r="7" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.5"/><path d="M51 147l2 2 4-5" fill="none" stroke="#34d399" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><text x="72" y="151" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" fill="#eaf2ff" text-anchor="start">Defined scope and timeline</text><circle cx="54" cy="176" r="7" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.5"/><path d="M51 176l2 2 4-5" fill="none" stroke="#34d399" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><text x="72" y="180" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" fill="#eaf2ff" text-anchor="start">A small first milestone</text><circle cx="54" cy="205" r="7" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.5"/><path d="M51 205l2 2 4-5" fill="none" stroke="#34d399" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><text x="72" y="209" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" fill="#eaf2ff" text-anchor="start">Repo, demo or notes to start from</text>
+<circle cx="494" cy="118" r="7" fill="#fb7185" fill-opacity="0.1" stroke="#fb7185" stroke-opacity="0.45"/><path d="M491 118l6 0" stroke="#fb7185" stroke-width="1.4" stroke-linecap="round"/><text x="512" y="122" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" fill="#eaf2ff" text-anchor="start">Only a vague idea, no scope</text><circle cx="494" cy="147" r="7" fill="#fb7185" fill-opacity="0.1" stroke="#fb7185" stroke-opacity="0.45"/><path d="M491 147l6 0" stroke="#fb7185" stroke-width="1.4" stroke-linecap="round"/><text x="512" y="151" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" fill="#eaf2ff" text-anchor="start">No technical path yet</text><circle cx="494" cy="176" r="7" fill="#fb7185" fill-opacity="0.1" stroke="#fb7185" stroke-opacity="0.45"/><path d="M491 176l6 0" stroke="#fb7185" stroke-width="1.4" stroke-linecap="round"/><text x="512" y="180" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" fill="#eaf2ff" text-anchor="start">Everything is urgent, nothing planned</text><circle cx="494" cy="205" r="7" fill="#fb7185" fill-opacity="0.1" stroke="#fb7185" stroke-opacity="0.45"/><path d="M491 205l6 0" stroke="#fb7185" stroke-width="1.4" stroke-linecap="round"/><text x="512" y="209" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="11" fill="#eaf2ff" text-anchor="start">No way to review or test results</text></svg>

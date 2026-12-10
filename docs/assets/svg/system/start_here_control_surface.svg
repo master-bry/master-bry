@@ -1,1 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img"><title>Start here control surface</title><defs><linearGradient id="e4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#22c55e"/></linearGradient><pattern id="p4" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#0ea5e9" stroke-opacity="0.05"/></pattern></defs><rect x="1" y="1" width="898" height="158" rx="14" fill="#111c33"/><rect x="1" y="1" width="898" height="158" rx="14" fill="url(#p4)"/><rect x="1" y="1" width="898" height="158" rx="14" fill="none" stroke="url(#e4)" stroke-opacity="0.75" stroke-width="1.8" stroke-dasharray="420 120" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-540" dur="22s" repeatCount="indefinite"/></rect><text x="30" y="34" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#94a3b8" text-anchor="start">START HERE</text><line x1="150" y1="80" x2="750" y2="80" stroke="#1e293b" stroke-width="2"/><line x1="150" y1="80" x2="750" y2="80" stroke="#0ea5e9" stroke-opacity="0.7" stroke-width="2" stroke-dasharray="8 24"><animate attributeName="stroke-dashoffset" from="0" to="-176" dur="16s" repeatCount="indefinite"/></line><circle cx="150" cy="80" r="26" fill="#0f172a" stroke="#0ea5e9" stroke-width="2"/><circle cx="150" cy="80" r="7" fill="#0ea5e9"><animate attributeName="r" values="7;9;7" dur="8s" repeatCount="indefinite"/></circle><text x="150" y="128" font-family="JetBrains Mono, Consolas, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700">GitHub</text><text x="150" y="148" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#94a3b8" text-anchor="middle">master-bry</text><circle cx="450" cy="80" r="26" fill="#0f172a" stroke="#22c55e" stroke-width="2"/><circle cx="450" cy="80" r="7" fill="#22c55e"><animate attributeName="r" values="7;9;7" dur="8s" repeatCount="indefinite"/></circle><text x="450" y="128" font-family="JetBrains Mono, Consolas, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700">Labs</text><text x="450" y="148" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#94a3b8" text-anchor="middle">web / mobile / data</text><circle cx="750" cy="80" r="26" fill="#0f172a" stroke="#f59e0b" stroke-width="2"/><circle cx="750" cy="80" r="7" fill="#f59e0b"><animate attributeName="r" values="7;9;7" dur="8s" repeatCount="indefinite"/></circle><text x="750" y="128" font-family="JetBrains Mono, Consolas, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700">Collaboration</text><text x="750" y="148" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#94a3b8" text-anchor="middle">open to work</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img"><title>Start here control surface</title><defs>
+  <linearGradient id="bgstart" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050a16"/>
+    <stop offset="0.55" stop-color="#081426"/>
+    <stop offset="1" stop-color="#0a1b32"/>
+  </linearGradient>
+  <linearGradient id="rimstart" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#22d3ee"/>
+    <stop offset="0.55" stop-color="#3b82f6"/>
+    <stop offset="1" stop-color="#8b5cf6"/>
+  </linearGradient>
+  <linearGradient id="fadestart" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+    <stop offset="0.2" stop-color="#22d3ee" stop-opacity="0.9"/>
+    <stop offset="0.8" stop-color="#8b5cf6" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="gastart" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="gbstart" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="gridstart" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#22d3ee" stroke-opacity="0.045"/>
+  </pattern>
+  <filter id="glowstart" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="0.75" y="0.75" width="898.5" height="158.5" rx="18" fill="url(#bgstart)"/>
+<rect x="0.75" y="0.75" width="898.5" height="158.5" rx="18" fill="url(#gridstart)"/>
+<ellipse cx="108" cy="12.8" rx="414" ry="120" fill="url(#gastart)"/>
+<ellipse cx="828" cy="153.6" rx="378" ry="124.80000000000001" fill="url(#gbstart)"/>
+<rect x="0.75" y="0.75" width="898.5" height="158.5" rx="18" fill="none" stroke="url(#rimstart)" stroke-width="1.4" stroke-opacity="0.72"/>
+<path d="M18 31V18H31" fill="none" stroke="#22d3ee" stroke-opacity="0.3" stroke-width="1.4" stroke-linecap="round"/><path d="M869 18H882V31" fill="none" stroke="#22d3ee" stroke-opacity="0.3" stroke-width="1.4" stroke-linecap="round"/><path d="M882 129V142H869" fill="none" stroke="#22d3ee" stroke-opacity="0.3" stroke-width="1.4" stroke-linecap="round"/><path d="M31 142H18V129" fill="none" stroke="#22d3ee" stroke-opacity="0.3" stroke-width="1.4" stroke-linecap="round"/>
+<text x="34" y="36" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="10" fill="#22d3ee" text-anchor="start" letter-spacing="2.4">START HERE / ROUTES</text>
+<text x="866" y="36" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9" fill="#6e86a6" text-anchor="end" letter-spacing="1.8">3 SIGNALS</text>
+<path d="M150 92H750" stroke="#1b304c" stroke-width="1.4"/>
+<path d="M150 92H750" stroke="url(#fadestart)" stroke-width="1.4" stroke-dasharray="6 24" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-180" dur="14s" repeatCount="indefinite"/></path>
+<circle cx="150" cy="86" r="25" fill="#0b1729" stroke="#22d3ee" stroke-opacity="0.55"/><circle cx="150" cy="86" r="6" fill="#22d3ee"><animate attributeName="r" values="5;7;5" dur="7s" repeatCount="indefinite"/></circle><text x="150" y="50" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8" fill="#6e86a6" text-anchor="middle" letter-spacing="1.2">01</text><text x="150" y="132" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="15" fill="#eaf2ff" text-anchor="middle" font-weight="700">GitHub</text><text x="150" y="149" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#93a8c6" text-anchor="middle">master-bry</text><circle cx="450" cy="86" r="25" fill="#0b1729" stroke="#34d399" stroke-opacity="0.55"/><circle cx="450" cy="86" r="6" fill="#34d399"><animate attributeName="r" values="5;7;5" dur="7s" repeatCount="indefinite"/></circle><text x="450" y="50" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8" fill="#6e86a6" text-anchor="middle" letter-spacing="1.2">02</text><text x="450" y="132" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="15" fill="#eaf2ff" text-anchor="middle" font-weight="700">Labs</text><text x="450" y="149" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#93a8c6" text-anchor="middle">web / mobile / data</text><circle cx="750" cy="86" r="25" fill="#0b1729" stroke="#fbbf24" stroke-opacity="0.55"/><circle cx="750" cy="86" r="6" fill="#fbbf24"><animate attributeName="r" values="5;7;5" dur="7s" repeatCount="indefinite"/></circle><text x="750" y="50" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8" fill="#6e86a6" text-anchor="middle" letter-spacing="1.2">03</text><text x="750" y="132" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="15" fill="#eaf2ff" text-anchor="middle" font-weight="700">Collaboration</text><text x="750" y="149" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#93a8c6" text-anchor="middle">open to work</text></svg>

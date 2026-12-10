@@ -1,1 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img"><title>Lab mission pipeline</title><defs><linearGradient id="e12" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#22c55e"/></linearGradient><pattern id="p12" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#0ea5e9" stroke-opacity="0.05"/></pattern></defs><rect x="1" y="1" width="898" height="148" rx="14" fill="#111c33"/><rect x="1" y="1" width="898" height="148" rx="14" fill="url(#p12)"/><rect x="1" y="1" width="898" height="148" rx="14" fill="none" stroke="url(#e12)" stroke-opacity="0.75" stroke-width="1.8" stroke-dasharray="420 120" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-540" dur="22s" repeatCount="indefinite"/></rect><text x="30" y="34" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#94a3b8" text-anchor="start">LAB MISSION PIPELINE</text><rect x="60" y="62" width="150" height="54" rx="8" fill="#0f172a" stroke="#0ea5e9" stroke-opacity="0.6"/><text x="135" y="95" font-family="JetBrains Mono, Consolas, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700">Idea</text><line x1="210" y1="89" x2="270" y2="89" stroke="#1e293b" stroke-width="2"/><line x1="210" y1="89" x2="270" y2="89" stroke="#0ea5e9" stroke-opacity="0.7" stroke-width="2" stroke-dasharray="8 24"><animate attributeName="stroke-dashoffset" from="0" to="-176" dur="16s" repeatCount="indefinite"/></line><rect x="270" y="62" width="150" height="54" rx="8" fill="#0f172a" stroke="#22c55e" stroke-opacity="0.6"/><text x="345" y="95" font-family="JetBrains Mono, Consolas, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700">Build</text><line x1="420" y1="89" x2="480" y2="89" stroke="#1e293b" stroke-width="2"/><line x1="420" y1="89" x2="480" y2="89" stroke="#22c55e" stroke-opacity="0.7" stroke-width="2" stroke-dasharray="8 24"><animate attributeName="stroke-dashoffset" from="0" to="-176" dur="16s" repeatCount="indefinite"/></line><rect x="480" y="62" width="150" height="54" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-opacity="0.6"/><text x="555" y="95" font-family="JetBrains Mono, Consolas, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700">Ship</text><line x1="630" y1="89" x2="690" y2="89" stroke="#1e293b" stroke-width="2"/><line x1="630" y1="89" x2="690" y2="89" stroke="#f59e0b" stroke-opacity="0.7" stroke-width="2" stroke-dasharray="8 24"><animate attributeName="stroke-dashoffset" from="0" to="-176" dur="16s" repeatCount="indefinite"/></line><rect x="690" y="62" width="150" height="54" rx="8" fill="#0f172a" stroke="#0ea5e9" stroke-opacity="0.6"/><text x="765" y="95" font-family="JetBrains Mono, Consolas, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle" font-weight="700">Maintain</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img"><title>Lab mission pipeline</title><defs>
+  <linearGradient id="bgmission" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050a16"/>
+    <stop offset="0.55" stop-color="#081426"/>
+    <stop offset="1" stop-color="#0a1b32"/>
+  </linearGradient>
+  <linearGradient id="rimmission" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#34d399"/>
+    <stop offset="0.55" stop-color="#3b82f6"/>
+    <stop offset="1" stop-color="#8b5cf6"/>
+  </linearGradient>
+  <linearGradient id="fademission" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#34d399" stop-opacity="0"/>
+    <stop offset="0.2" stop-color="#34d399" stop-opacity="0.9"/>
+    <stop offset="0.8" stop-color="#8b5cf6" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="gamission" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#34d399" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="gbmission" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="gridmission" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#22d3ee" stroke-opacity="0.045"/>
+  </pattern>
+  <filter id="glowmission" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="0.75" y="0.75" width="898.5" height="148.5" rx="18" fill="url(#bgmission)"/>
+<rect x="0.75" y="0.75" width="898.5" height="148.5" rx="18" fill="url(#gridmission)"/>
+<ellipse cx="108" cy="12" rx="414" ry="112.5" fill="url(#gamission)"/>
+<ellipse cx="828" cy="144" rx="378" ry="117" fill="url(#gbmission)"/>
+<rect x="0.75" y="0.75" width="898.5" height="148.5" rx="18" fill="none" stroke="url(#rimmission)" stroke-width="1.4" stroke-opacity="0.72"/>
+<text x="32" y="34" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="10" fill="#34d399" text-anchor="start" letter-spacing="2.4">LAB MISSION / PIPELINE</text>
+<text x="868" y="34" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8.5" fill="#6e86a6" text-anchor="end" letter-spacing="1.4">IDEA → IMPACT</text>
+<path d="M210 91h42" stroke="#1b304c" stroke-width="1.2"/><path d="M210 91h42" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="5 14"><animate attributeName="stroke-dashoffset" from="0" to="-114" dur="14s" repeatCount="indefinite"/></path><rect x="60" y="62" width="150" height="62" rx="14" fill="#0b1729" stroke="#22d3ee" stroke-opacity="0.32"/><rect x="60" y="62" width="150" height="62" rx="14" fill="url(#gridmission)" opacity="0.45"/><text x="75" y="80" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8" fill="#22d3ee" text-anchor="start" letter-spacing="1.4">01</text><text x="135" y="105" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="15" fill="#eaf2ff" text-anchor="middle" font-weight="700">Idea</text><path d="M420 91h42" stroke="#1b304c" stroke-width="1.2"/><path d="M420 91h42" stroke="#34d399" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="5 14"><animate attributeName="stroke-dashoffset" from="0" to="-114" dur="14s" repeatCount="indefinite"/></path><rect x="270" y="62" width="150" height="62" rx="14" fill="#0b1729" stroke="#34d399" stroke-opacity="0.32"/><rect x="270" y="62" width="150" height="62" rx="14" fill="url(#gridmission)" opacity="0.45"/><text x="285" y="80" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8" fill="#34d399" text-anchor="start" letter-spacing="1.4">02</text><text x="345" y="105" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="15" fill="#eaf2ff" text-anchor="middle" font-weight="700">Build</text><path d="M630 91h42" stroke="#1b304c" stroke-width="1.2"/><path d="M630 91h42" stroke="#fbbf24" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="5 14"><animate attributeName="stroke-dashoffset" from="0" to="-114" dur="14s" repeatCount="indefinite"/></path><rect x="480" y="62" width="150" height="62" rx="14" fill="#0b1729" stroke="#fbbf24" stroke-opacity="0.32"/><rect x="480" y="62" width="150" height="62" rx="14" fill="url(#gridmission)" opacity="0.45"/><text x="495" y="80" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8" fill="#fbbf24" text-anchor="start" letter-spacing="1.4">03</text><text x="555" y="105" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="15" fill="#eaf2ff" text-anchor="middle" font-weight="700">Ship</text><rect x="690" y="62" width="150" height="62" rx="14" fill="#0b1729" stroke="#8b5cf6" stroke-opacity="0.32"/><rect x="690" y="62" width="150" height="62" rx="14" fill="url(#gridmission)" opacity="0.45"/><text x="705" y="80" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="8" fill="#8b5cf6" text-anchor="start" letter-spacing="1.4">04</text><text x="765" y="105" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="15" fill="#eaf2ff" text-anchor="middle" font-weight="700">Maintain</text>
+<text x="450" y="142" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="9" fill="#6e86a6" text-anchor="middle" letter-spacing="0.6">small loops, repeated with discipline</text></svg>
