@@ -1,18 +1,20 @@
 # Visual Audit
 
-This audit defines the quality bar for the README and docs SVGs.
+This audit defines the quality bar for the README and docs SVGs. The shared system is **Aurora Signal**: navy depths, a cyan → blue → violet rim, emerald / amber state signals, fine grids and mono labels.
 
 ## Audit Scope
 
-Major visuals: SVGs used as navigation, headers, lab cards, project cards, profile maps, collaboration panels and domain diagrams under `docs/assets/svg/`.
+Major visuals: SVGs used as navigation, headers, lab cards, project cards, profile maps, collaboration panels and domain diagrams under `docs/assets/svg/`. Generated telemetry (`assets/stats.svg`, `assets/trophies.svg`) follows the same palette through `scripts/generate-stats.mjs`.
 
 ## Current Standard
 
 | Requirement | Standard |
 | --- | --- |
 | Text readability | Text fits inside its container and stays readable at README widths. |
-| Layout | Shapes, labels and routes do not overlap. |
+| Layout | Shapes, labels and routes do not overlap; no text sits on a footer rule. |
 | Spacing | Dense panels have clear gutters between title, content and footer. |
+| Palette | Navy gradient field, aurora rim, one primary signal per composition plus a state accent. |
+| Type | `Space Grotesk` display, `JetBrains Mono` labels, consistent fallbacks. |
 | Motion | Border motion is slow, pulses are subtle, routes are staggered. |
 | Repetition | New SVGs use a distinct composition unless part of a matched set. |
 | Accessibility | Every major SVG usage has useful alt text. |
@@ -21,24 +23,25 @@ Major visuals: SVGs used as navigation, headers, lab cards, project cards, profi
 
 | Asset | Role | Decision |
 | --- | --- | --- |
-| `docs/assets/svg/pages/system_access_title.svg` | Section title | Keep. Clear entry point for the portal area. |
-| `docs/assets/svg/system/portal_main.svg` | Identity and portfolio card | Keep prominent. |
-| `docs/assets/svg/system/web_lab.svg`, `mobile_lab.svg`, `data_lab.svg` | Lab routes | Keep as a matched set. |
-| `docs/assets/svg/system/explore_labs_button.svg` | Labs call to action | Keep. |
-| `docs/assets/svg/pages/core_panel.svg` | Identity panel | Keep. |
-| `docs/assets/svg/system/profile_architecture.svg` | System map | Keep below the core panel. |
+| `assets/header.svg` | Hero banner | Keep full-width. Identity, status and monogram card. |
+| `docs/assets/svg/system/start_here_control_surface.svg` | First navigation | Keep directly under the intro. |
+| `docs/assets/svg/system/web_lab.svg`, `mobile_lab.svg`, `data_lab.svg` | Lab routes | Keep as a matched set with per-lab accent. |
+| `docs/assets/svg/system/portal_main.svg` | Identity card | Keep as the compact profile summary. |
+| `docs/assets/svg/pages/core_panel.svg` | Identity panel | Keep for the docs portal. |
+| `docs/assets/svg/system/profile_architecture.svg` | System map | Keep as the structural overview. |
 | `docs/assets/svg/pages/tech_projects_panel.svg` | Projects route | Keep as navigation, not a hero. |
 | `docs/assets/svg/pages/domains_panel.svg` | Domains route | Keep as navigation, not a hero. |
 | `docs/assets/svg/pages/collaboration_panel.svg` | Collaboration route | Keep near the contact section. |
+| `assets/stats.svg`, `assets/trophies.svg` | Telemetry | Generated; never hand-edit. |
 
 ## Docs-Level Visuals
 
 | Asset group | Standard |
 | --- | --- |
-| Navigation SVGs | Consistent size and simple labels. |
+| Navigation SVGs | Consistent 300×100 frame and simple labels. |
 | Project cards | Slow border animation, no competing motion across all cards. |
-| Collaboration diagrams | More structured than project cards. |
-| Domain diagrams | Unique compositions for the domain map and principles. |
+| Collaboration diagrams | More structured than project cards; signal color per track. |
+| Domain diagrams | Unique compositions for the domain radar and principles. |
 
 ## Restraint Rule
 
@@ -52,4 +55,8 @@ Run the local checks after moving or adding assets:
 npm run check
 ```
 
-For layout-sensitive SVG edits, also inspect the rendered result in GitHub preview or a browser before committing.
+For layout-sensitive SVG edits, also render the SVG in a browser and confirm that no text leaves its card, collides with another label or crosses a footer rule. Regenerate telemetry with:
+
+```bash
+node scripts/generate-stats.mjs
+```

@@ -4,7 +4,7 @@ This repository is a public profile system. The visuals should feel technical, i
 
 ## Visual Direction
 
-A calm system interface: dark slate background, bright signal colors, compact labels and enough spacing for GitHub Markdown rendering.
+**Aurora Signal** — a deep-space interface with a calm navy field, an aurora rim (cyan → blue → violet), and emerald / amber signals. The system should feel precise and technical before it feels decorative: fine grids, defined corner brackets, compact mono labels and generous negative space.
 
 Use visuals when they clarify structure, navigation or project identity. Do not add a large SVG just because a section feels short.
 
@@ -15,22 +15,26 @@ Use visuals when they clarify structure, navigation or project identity. Do not 
 - Leave generous internal padding; GitHub scales images down aggressively.
 - Avoid text sitting on animated routes, bright borders or dense lines.
 - Use cards and nodes only when they explain a real concept.
+- Keep text at least one full line above footer rules and labels.
 - Render-check any major SVG after layout changes.
-- Use `JetBrains Mono` with a `monospace` fallback. No emoji inside SVG text.
+- Use `Space Grotesk` for display type and `JetBrains Mono` for labels, both with `sans-serif` / `monospace` fallbacks. No emoji inside SVG text.
 
 ## Color Use
 
 | Role | Color |
 | --- | --- |
-| Background | `#0f172a` |
-| Panel | `#111c33` |
-| Border | `#1e293b` |
-| Primary signal (sky) | `#0ea5e9` |
-| System state (green) | `#22c55e` |
-| Highlight (amber) | `#f59e0b` |
-| Body text | `#e2e8f0`, muted `#94a3b8` |
+| Background gradient | `#050a16` → `#081426` → `#0a1b32` |
+| Panel | `#0b1729`, raised `#0e1e35` |
+| Border / grid | `#1b304c`, soft `#13253d` |
+| Primary signal (cyan) | `#22d3ee` |
+| Secondary signal (blue) | `#3b82f6` |
+| Aurora accent (violet) | `#8b5cf6` |
+| System state (emerald) | `#34d399` |
+| Highlight (amber) | `#fbbf24` |
+| Alert (rose) | `#fb7185` |
+| Body text | `#eaf2ff`, muted `#93a8c6`, dim `#6e86a6` |
 
-Use the signal colors as accents, not as full-panel fills. A page should not read as one color only.
+Use the signal colors as accents, not as full-panel fills. The cyan → blue → violet rim is the shared signature; emerald and amber carry state. A page should not read as one color only.
 
 ## Motion
 
