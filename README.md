@@ -5,7 +5,7 @@
 <h1 align="center">Brayan Ngowi <samp>· master-bry</samp></h1>
 
 <p align="center">
-  <samp>Software engineer building web &amp; mobile products, reliable APIs and data pipelines.</samp>
+  <samp>Software engineer building web &amp; mobile products, reliable APIs, and data pipelines.</samp>
 </p>
 
 <p align="center">
