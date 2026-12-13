@@ -177,6 +177,10 @@ A small set that shows how I think across the stack: interface, API, mobile deli
 </p>
 
 <p align="center">
+  <sub>Stats refresh automatically via the daily GitHub Actions workflow.</sub>
+</p>
+
+<p align="center">
   <img src="./assets/trophies.svg" width="92%" alt="GitHub trophies across stars, commits, followers, repositories, pull requests, issues, languages and experience" />
 </p>
 
