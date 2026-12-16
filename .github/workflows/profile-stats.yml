@@ -36,8 +36,13 @@ jobs:
 
       - name: Commit changes
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Use the repo owner's noreply identity so commits are linked to the account
+          git config user.name "master-bry"
+          git config user.email "${{ github.repository_owner_id }}+master-bry@users.noreply.github.com"
           git add assets/stats.svg assets/trophies.svg
-          git diff --cached --quiet && git commit --allow-empty -m "chore: daily profile stats refresh" || git commit -m "Update profile stats"
-          git push
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: daily profile stats refresh"
+            git push
+          fi
